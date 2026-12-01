@@ -1,87 +1,81 @@
 {
-  "_nota": "Monitoreo de competencia rnnclex.com (Ryze, tarea viernes 2:00). PRECIOS SOLO USO INTERNO: no publicar comparaciones de precios en el sitio (regla del cliente) salvo verificacion con fuente+fecha y solo como contraste de valor. Grupo A = en espanol (prioridad), B = plataformas premium EN, C = solo contexto. Nunca incluir enfermerausa.com ni enfermeraenestadosunidos.com.",
-  "actualizado": "2026-11-01",
+  "_nota": "Monitoreo de competencia rnnclex.com (Ryze, tarea mensual dia 1). PRECIOS SOLO USO INTERNO: no publicar comparaciones de precios en el sitio (regla del cliente) salvo verificacion con fuente+fecha y solo como contraste de valor. Grupo A = en espanol (prioridad), B = plataformas premium EN, C = solo contexto. Nunca incluir enfermerausa.com ni enfermeraenestadosunidos.com.",
+  "actualizado": "2026-12-01",
   "competidores": [
     {
       "competidor": "NCLEX Crusade",
       "dominio": "nclexcrusade.com",
       "grupo": "A",
-      "fecha": "2026-11-01",
-      "hallazgos_2026-11-01": [
-        "SEO (DataForSEO ranked_keywords es-US 1-nov-2026): 15 keywords top-100, 7 nuevas ('7-day training', 'nclex crusade notes'); sigue sin keywords genericas en espanol.",
-        "PRODUCTO NUEVO (home 1-nov-2026): 'Centro de Diagnostico' ahora tambien en nclexcrusade.com (antes solo en .international) + modulo IPQ en el funnel.",
-        "ETV organico ~106 (DataForSEO relevant_pages 1-nov-2026) - visibilidad pequena pero subiendo.",
-        "Backlinks: 134 backlinks, 78 RD, spam score 36 (DataForSEO summary 1-nov-2026)."
+      "fecha": "2026-12-01",
+      "hallazgos_2026-12-01": [
+        "SEO (DataForSEO ranked_keywords es-US 1-dic-2026): 0 keywords top-100 en espanol — igual que 16-oct; pierde las 15 que tenia el 1-nov (fueron de dominios de terceros, no suyas).",
+        "WEB (home 1-dic-2026): nuevo 'Centro de Diagnostico' gratis en home (test estatico de 30 preguntas en ncqb.nclexcrusadeqbank.com) — sigue la estrategia de captura gratuita; nuestro Readiness Assessment CAT adaptativo sigue siendo el contraste.",
+        "ETV organico ~44 (DataForSEO relevant_pages 1-dic-2026), 12 keywords EN en home; bajo y estable.",
+        "Backlinks: 148 backlinks, 91 RD, spam score 39 (DataForSEO summary 1-dic-2026) — sigue creciendo la base de enlaces (+14 backlinks vs 1-nov)."
       ],
       "hallazgos": [
-        "16-10-2026: MODULO NUEVO: IPQ (Intensive Practice Question) - practica avanzada para graduados de Dominate.",
-        "16-10-2026: OFERTA/FUNNEL: Master Class abierta via Kajabi; gestoria Board+NCLEX y curso de ingles Level UP.",
-        "16-10-2026: VIDEO: 'NCLEX Exam Fee Increase 2027' en Facebook capitalizando la tarifa.",
-        "16-10-2026: SEO: 0 keywords rankeando top-100 es-US; visibilidad por redes, no organico."
+        "1-nov-2026: Centro de Diagnostico tambien en nclexcrusade.com; modulo IPQ en funnel.",
+        "16-10-2026: IPQ (Intensive Practice Question) para graduados de Dominate; Master Class via Kajabi; video 'NCLEX Exam Fee Increase 2027'."
       ],
       "acciones": [
-        "RE-VERSIONAR: artículo propio de plan de estudio guiado (respuesta al enfoque intensivo de 21 dias) - item planned en seo/plan.json."
+        "IGNORAR en SEO (0 keywords es-US): su amenaza es redes + funnel gratuito; cubierto por el refresh planned de /preparacion-nclex/preguntas-practica/ (reintento 12-06)."
       ],
-      "items_creados": ["/estrategias-examen/plan-de-estudio-nclex/"]
+      "items_creados": []
     },
     {
       "competidor": "NCLEX Crusade International",
       "dominio": "nclexcrusadeinternational.com",
       "grupo": "A",
-      "fecha": "2026-11-01",
-      "hallazgos_2026-11-01": [
-        "PRECIOS (USO INTERNO, home 1-nov-2026): Master 21 USD 897 (o 3 pagos de 332), igual que 16-oct.",
-        "PRODUCTO NUEVO (home 1-nov-2026): pagina 'new-course-coming-soon' visible - preparan un tercer curso.",
-        "SEO (DataForSEO ranked_keywords es-US 1-nov-2026): sigue sin keywords genericas es-US; su trafico viene de Master 21 y redes.",
-        "Backlinks: 56 backlinks, 53 RD, spam score 58 - perfil masivo/spammy sin autoridad organica (DataForSEO summary 1-nov-2026)."
+      "fecha": "2026-12-01",
+      "hallazgos_2026-12-01": [
+        "PRECIOS (USO INTERNO, home 1-dic-2026): Master 21 USD 897 (o 3 pagos de 332) — sin cambio vs 16-oct y 1-nov; acceso 180 dias.",
+        "SEO (DataForSEO ranked_keywords es-US 1-dic-2026): 0 keywords top-100 — igual que 16-oct y 1-nov; su trafico es Master 21 + redes.",
+        "Backlinks: 74 backlinks, 70 RD, spam score 61 (DataForSEO summary 1-dic-2026) — perfil spammy sin autoridad organica."
       ],
       "hallazgos": [
-        "16-10-2026: CAMBIO DE PRECIO (USO INTERNO, home 16-10-2026): Master 21 de USD 997 a USD 897 (o 3 pagos de 332); acceso 180 dias.",
-        "16-10-2026: PRODUCTO NUEVO: 'Centro de Diagnostico' - test gratuito de 30 preguntas (ncqb.nclexcrusadeqbank.com/test).",
-        "16-10-2026: SEO: 0 keywords top-100 es-US; 1475 dominios de referencia spam score 53.",
-        "16-10-2026: Master 21 incluye videos, pre/post assessment de 85 preguntas, 14 mini-examenes, 1 coaching 1:1."
+        "16-10-2026: precio Master 21 de USD 997 a USD 897; Centro de Diagnostico 30 preguntas; 1-nov: pagina 'new-course-coming-soon' visible."
       ],
       "acciones": [
-        "RE-VERSIONAR: nuestro quiz gratis + Readiness Assessment CAT como diagnostico real (mejor que un test de 30 preguntas estatico) - refresh de /preparacion-nclex/preguntas-practica/ en seo/plan.json."
+        "IGNORAR en SEO: sin movimiento organico ni de precios en diciembre."
       ],
-      "items_creados": ["/preparacion-nclex/preguntas-practica/ (refresh)"]
+      "items_creados": []
     },
     {
       "competidor": "ProTalent US",
       "dominio": "protalentus.com",
       "grupo": "A",
-      "fecha": "2026-11-01",
-      "hallazgos_2026-11-01": [
-        "SEO - MOVIMIENTO DEL MES (DataForSEO ranked_keywords es-US 1-nov-2026): ProTalentUS entra en organico por primera vez con 5 keywords top-100, TODAS en espanol de proceso/homologacion: 'como ser enfermera en estados unidos', 'que necesito para ejercer la enfermeria en estados unidos', 'como obtener una licencia de enfermeria en estados unidos', 'licencia de enfermeria en estados unidos para extranjeros', 'como aplicar para enfermeria en estados unidos' (pos 21-50, KD 45-51) - terreno que atacamos con el item planned.",
-        "WEB (1-nov-2026): SPA (React/Vite) con solo 3 URLs accesibles para Google (/, /blog/, /blog/homologar-enfermeria-estados-unidos/); el hub del blog no se indexa.",
-        "Backlinks: 56 backlinks, 53 RD, spam score 58 (DataForSEO summary 1-nov-2026) - perfil spammy igual que Crusade Intl.",
-        "DataForSEO relevant_pages solo devuelve su home; ETV organico 0 (sin trafico medible)."
+      "fecha": "2026-12-01",
+      "hallazgos_2026-12-01": [
+        "SEO - MOVIMIENTO DEL MES (DataForSEO ranked_keywords es-US 1-dic-2026): ProTalentUS CAE a 0 keywords top-100 — pierde las 5 que gano el 1-nov ('como ser enfermera en estados unidos' etc., pos 21-50). Su entrada organica de noviembre no se sostuvo.",
+        "WEB (1-dic-2026): el sitio sigue activo (crawleo DataForSEO: posicionamiento 'sin invertir una fortuna'); web_fetch directo falla (site bloquea el crawler de lectura; no es caida del sitio).",
+        "Backlinks: 60 backlinks, 57 RD, spam score 57 (DataForSEO summary 1-dic-2026)."
       ],
       "hallazgos": [
-        "16-10-2026: publicacion diaria en Instagram 6-12 oct (~1000 seguidores), posible lanzamiento de plataforma NCLEX.",
-        "16-10-2026: reel del 9-oct '¿Donde puedes presentar el NCLEX y cuanto cuesta?' rankea en el carrusel de 'cuanto cuesta el nclex'.",
-        "16-10-2026: alianza con UNITEC + Walden University (ingles medico + NCLEX + visa TN)."
+        "1-nov-2026: 5 keywords es-US pos 21-50; SPA con 3 URLs; ETV organico 0.",
+        "16-10-2026: Instagram diario ~1000 seguidores; reel '¿Donde puedes presentar el NCLEX y cuanto cuesta?'; alianza UNITEC + Walden."
       ],
       "acciones": [
-        "MEJORAR: /cuanto-cuesta-el-nclex/ con la tarifa 2027 (NCSBN) y tabla de costos totales - el mismo terreno donde su reel ya rankea.",
-        "Observar lanzamiento de su 'plataforma propia' la proxima semana."
+        "MANTENER el articulo /proceso-licencia-homologacion/como-ser-enfermera-en-estados-unidos/ (published 3-nov): su posicionamiento rival desaparecio pero la keyword sigue con volumen 30/mes y la SERP hispana sigue debil."
       ],
-      "items_creados": ["/cuanto-cuesta-el-nclex/ (refresh)", "/proceso-licencia-homologacion/como-ser-enfermera-en-estados-unidos/ (planned 1-nov-2026)"]
+      "items_creados": []
     },
     {
       "competidor": "Archer Review",
       "dominio": "archerreview.com",
       "grupo": "B",
-      "fecha": "2026-11-01",
-      "hallazgos_2026-11-01": [
-        "Escala (DataForSEO ranked_keywords 1-nov-2026): 4242 keywords top-100, ETV organico ~86.7k, 2019 nuevas - ritmo de publicacion alto, foco NCLEX/TEAS en ingles.",
-        "Sigue sin posicionarse en NCLEX espanol; el hueco sigue libre."
+      "fecha": "2026-12-01",
+      "hallazgos_2026-12-01": [
+        "ESCALADA (DataForSEO ranked_keywords es-US 1-dic-2026): 120 keywords top-100 es-US (48 nuevas) con ETV organico ~12.564 — en noviembre tenian ~4.242 keywords EN y 0 presencia en es-US. Entraron en organico EN-hispano: 'nclex review' (2400/mes) y 'nclex prep' (6600/mes) ya en pos 4, 'nclex study guide' (4400/mes) pos 4 (subio desde 15).",
+        "Aun sin contenido en espanol: sus keywords es-US son terminos EN que hispanohablantes buscan. El hueco 'NCLEX en espanol' sigue libre.",
+        "Lanzaron /free-nclex-study-guides/ (subio pos 15->4 en 'nclex study guide')."
       ],
       "hallazgos": [
-        "16-10-2026: EMPUJE EN TEAS 7 con keywords nuevas (ati testing, ati exam, ati teas, practice teas test)."
+        "16-10-2026: empuje TEAS 7.",
+        "1-nov-2026: 4242 keywords, ETV ~86.7k EN, sin es-US."
       ],
       "acciones": [
-        "IGNORAR: TEAS 7 es otro mercado (admisión pre-enfermeria, en ingles); relevante solo como referencia de ritmo de publicacion."
+        "APRENDER (no clonar): su guia gratis es el contraste para nuestro refresh de /blog/ con lead magnet en espanol (ya aplicado 8-nov); nuestro diferenciador es bilingue + USD 19/mes.",
+        "VIGILAR: si Archer lanza contenido en espanol, activar comparativa bilingue."
       ],
       "items_creados": []
     },
@@ -89,18 +83,17 @@
       "competidor": "UWorld Nursing",
       "dominio": "nursing.uworld.com",
       "grupo": "B",
-      "fecha": "2026-11-01",
-      "hallazgos_2026-11-01": [
-        "INTERNACIONALIZACION (blog 1-nov-2026): UWorld lanza NCLEX-RN EN FRANCES para Canada - primera vez que un grupo B saca NCLEX en otro idioma. Senal: los grandes miran no-ingles; el espanol todavia esta libre.",
-        "Escala (DataForSEO ranked_keywords 1-nov-2026): 5184 keywords top-100, 1560 nuevas - expandieron topic-pages de study-plan y pass-rates.",
-        "Sigue sin NCLEX espanol."
+      "fecha": "2026-12-01",
+      "hallazgos_2026-12-01": [
+        "ESCALADA (DataForSEO ranked_keywords es-US 1-dic-2026): 116 keywords top-100 es-US (22 nuevas), ETV organico ~8.449, y 3 posiciones 1-3: 'nclex prep course' (9900/mes) pos 2, 'free nclex practice questions' (4400/mes) pos 4, 'uworld nclex' (9900/mes) pos 2. Ahora tambien paga ads en es-US ('nclex review course' pos 6 paid).",
+        "Sigue sin NCLEX en espanol (su paso internacional fue frances para Canada el 1-nov): el hueco hispano sigue libre."
       ],
       "hallazgos": [
-        "16-10-2026: paginas de preguntas gratis por tema NCLEX apareciendo como nuevas.",
-        "16-10-2026: video Facebook 'NCLEX registration fee goes to $350 on February 1'."
+        "1-nov-2026: 5184 keywords EN, NCLEX-RN en frances para Canada.",
+        "16-10-2026: topic-pages por tema; video tarifa USD 350."
       ],
       "acciones": [
-        "APRENDER (no clonar): el patron de topic-pages por tema refuerza nuestro cluster /preparacion-nclex/preguntas-practica/; ya cubierto con el refresh."
+        "VIGILAR: UWorld con ads + SEO en las mismas SERP donde rankeamos (nclex practice questions); nuestro /preparacion-nclex/preguntas-practica/ (refresh 12-06) es la pieza que defiende ese terreno en espanol."
       ],
       "items_creados": []
     },
@@ -108,44 +101,42 @@
       "competidor": "NCLEX Bootcamp",
       "dominio": "nclexbootcamp.com",
       "grupo": "B",
-      "fecha": "2026-11-01",
-      "hallazgos_2026-11-01": [
-        "SIN MOVIMIENTO MEDIBLE (DataForSEO ranked_keywords 1-nov-2026): 0 keywords top-100 US - igual que 16-oct."
+      "fecha": "2026-12-01",
+      "hallazgos_2026-12-01": [
+        "SIN MOVIMIENTO MEDIBLE (DataForSEO ranked_keywords es-US 1-dic-2026): 0 keywords top-100 — igual que 1-nov y 16-oct."
       ],
-      "hallazgos": [
-        "16-10-2026: sin movimiento medible, solo 51 dominios de referencia spam score 58."
-      ],
-      "acciones": ["IGNORAR esta semana."],
+      "hallazgos": [],
+      "acciones": ["IGNORAR este mes."],
       "items_creados": []
     }
   ],
   "descubrimiento": {
-    "fecha": "2026-11-01",
-    "metodo": "SERP es-US 1-nov-2026 de las 7 palabras objetivo + ranked_keywords de los 3 A (competitors_domain sin resultados utiles: sitio joven, ver 16-oct)",
-    "resultado": "2 dominios nuevos detectados en SERP es-US 1-nov-2026 (nuevos vs 16-oct):",
+    "fecha": "2026-12-01",
+    "metodo": "SERP es-US 1-dic-2026 de las 7 palabras objetivo + SERP es-MX de 'nclex para enfermeros mexicanos' (competitors_domain sin resultados: sitio pequeno en Labs)",
+    "resultado": "3 dominios nuevos detectados en SERPs hispanas 1-dic-2026 (nuevos vs 1-nov):",
     "candidatos_nuevos": [
       {
-        "competidor": "EnfermerasUSA (marketing)",
-        "dominio": "enfermerasenusa.com",
-        "grupo": "A-candidato",
-        "nota": "Aparecio 1 vez en SERP de 'como ser enfermera en estados unidos' (es-US, 1-nov-2026). Se anade solo si reaparece el proximo monitoreo (regla: 2 veces seguidas)."
-      },
-      {
-        "competidor": "FVI (Florida Vocational Institute)",
-        "dominio": "fvi.edu",
-        "grupo": "A-candidato",
-        "nota": "Pagina de NCLEX en espanol (fvi.edu/blog/nclex-examen-en-espanol/) aparecio 1 vez en SERP de 'como ser enfermera en estados unidos' (es-US, 1-nov-2026). Escuela de Florida con programa de enfermeria; se anade solo si reaparece (regla: 2 veces seguidas)."
-      },
-      {
         "competidor": "NurseAdemy",
-        "dominio": "facebook.com/nurseademy",
+        "dominio": "por confirmar (Facebook/Instagram)",
         "grupo": "A-candidato",
-        "nota": "Aparecio 1 vez en el carrusel de videos de 'cuanto cuesta el nclex' (es-US, 16-10-2026); NO reaparecio el 1-nov-2026. Sigue como candidato."
+        "nota": "Aparecio en SERP de 'mejor plataforma nclex en espanol' (es-US 1-dic) y antes en el carrusel de 'cuanto cuesta el nclex' (16-oct). 2 presencias no consecutivas; se confirma si reaparece el proximo monitoreo."
+      },
+      {
+        "competidor": "LicenseLab",
+        "dominio": "por confirmar",
+        "grupo": "A-candidato",
+        "nota": "Aparecio 1 vez en SERP de 'mejor plataforma nclex en espanol' (es-US 1-dic). Se anade si reaparece (regla 2 veces seguidas)."
+      },
+      {
+        "competidor": "LearNCLEX",
+        "dominio": "por confirmar",
+        "grupo": "A-candidato",
+        "nota": "Aparecio 1 vez en SERP de 'mejor plataforma nclex en espanol' (es-US 1-dic). Se anade si reaparece."
       }
     ]
   },
   "contexto_transversal": {
-    "tarifa_nclex": "NCSBN (fuente oficial, 21-08-2026): la tarifa de registro NCLEX sube de USD 200 a USD 350 en US/Australia el 1-feb-2027 (Canada CAD 360->570); primer ajuste desde el ano 2000. Quien complete el registro ANTES del 1-feb-2027 paga la tarifa actual, incluso si presenta despues. Fuente: ncsbn.org/news/nclex-fee-changes-feb1 y nclex.com/fees-payment.page. UWorld, ReMar, NCLEX High Yield, NCLEX Crusade y ProTalentUS ya lo estan comunicando; en el SERP es-US de 'cuanto cuesta el nclex' dominan los videos de competidores.",
-    "nota_tecnica": "Al 16-10-2026, https://rnnclex.com/cuanto-cuesta-el-nclex/ sirvio contenido de home (con encabezado heredado con enlace bit.ly de WhatsApp, que el cliente desactivo) en vez de la pagina de costos - verificar en la tarea tecnica que la URL publica la version Astro con el contenido correcto."
+    "tarifa_nclex": "NCSBN (fuente oficial, 21-08-2026): la tarifa de registro NCLEX sube de USD 200 a USD 350 en US/Australia el 1-feb-2027 (Canada CAD 360->570); primer ajuste desde el ano 2000. Quien complete el registro ANTES del 1-feb-2027 paga la tarifa actual, incluso si presenta despues. Fuente: ncsbn.org/news/nclex-fee-changes-feb1 y nclex.com/fees-payment.page.",
+    "backlinks_propios": "DataForSEO summary 1-dic-2026: rnnclex.com 70 backlinks / 66 RD / spam score 57. Crusade 148/91/39. Ventaja rival en enlaces: seguir con intercambio cuando haya socios (4 articulos publicados desde el ultimo intercambio, sin enlace de socio insertado)."
   }
 }
