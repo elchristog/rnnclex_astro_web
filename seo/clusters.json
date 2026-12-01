@@ -1,10 +1,10 @@
 {
-  "_nota": "Clusters tematicos de rnnclex.com. estado: planned | pilar_creado | completo. Volumenes de DataForSEO (Google US, idioma del keyword) y GSC (ventana 2026-09-16 a 2026-10-13) cuando se indican. Actualizado 2026-10-15 por Ryze (3 satelites nuevos publicados). 2026-11-01 (Ryze, dia 1 Investigacion): GSC re-leido con ventana 2026-10-04 a 2026-10-31 (28d) y cluster prioritario para el dia 3 marcado.",
-  "cluster_prioritario_dia_3": "Costos y fechas del examen",
-  "cluster_prioritario_motivo": "2 de las 7 palabras objetivo ('cuanto cuesta el nclex', 'fechas examen nclex'); GSC 28d 4-31 oct muestra 'fechas examen nclex' pos 6.5 con 155 imp y CTR 3.87% y 'cuanto cuesta el nclex' pos 15 con 81 imp - paginas con senal real y a un paso de top-10; el refresh de /proceso-licencia-homologacion/cuanto-cuesta-el-nclex/ con la tarifa NCSBN 2027 (USD 200->350 el 1-feb-2027) es el item con mejor retorno por hora de la tarea de Publicacion; la competencia (videos de UWorld y reels de ProTalentUS) domina el SERP con contenido no-citable.",
+  "_nota": "Clusters tematicos de rnnclex.com. estado: planned | pilar_creado | completo. Volumenes de DataForSEO (Google US, idioma del keyword) y GSC (ventana 2026-11-03 a 2026-11-30) cuando se indican. 2026-12-01 (Ryze, tarea mensual dia 1): GSC re-leido con ventana nov 28d y cluster prioritario para el dia 3 marcado.",
+  "cluster_prioritario_dia_3": "Preparacion y estudio",
+  "cluster_prioritario_motivo": "El terreno que el grupo B acabo de tomar en es-US: Archer entro en pos 4 de 'nclex review' (2400/mes), 'nclex prep' (6600/mes) y 'nclex study guide' (4400/mes), y UWorld en pos 2-3 de 'nclex prep course' (9900/mes) y 'free nclex practice questions' (4400/mes) — todos con terminos EN que hispanohablantes buscan, sin contenido en espanol. Nuestro cluster tiene las paginas vivas pero el refresh planned de /preparacion-nclex/preguntas-practica/ (diagnostico CAT vs test estatico de Crusade) lleva pendiente desde 1-nov con reintento al 2026-12-06: es el item con mejor retorno por hora y defiende las SERP donde la competencia acaba de entrar. En GSC nov el cluster ya muestra senal: 'readiness' 4 imp, 'nclex readiness assessment' 1 imp pos 24.",
   "cluster_prioritario_items_dia_3": [
-    "/proceso-licencia-homologacion/cuanto-cuesta-el-nclex/ (refresh: tabla 2026 vs 2027 + aviso NCSBN)",
-    "/examen-nclex/fechas/ (evaluar el 2026-11-14: no re-editar antes)"
+    "/preparacion-nclex/preguntas-practica/ (refresh planned desde 1-nov: reposicionar como diagnostico CAT, reintento 2026-12-06)",
+    "Evaluar resultado del refresh de /blog/ aplicado el 8-nov (GSC nov: 'examen nclex en espanol pdf' pos 14, 1 imp)"
   ],
   "clusters": [
     {
@@ -16,12 +16,13 @@
         {"url": "/estrategias-examen/como-pasar-el-nclex/", "estado": "live"},
         {"url": "/estrategias-examen/es-bueno-sacar-80-en-el-nclex/", "estado": "live"},
         {"url": "/estrategias-examen/plan-estudio-nclex-8-semanas/", "estado": "live"},
+        {"url": "/estrategias-examen/plan-estudio-nclex-4-semanas/", "estado": "live"},
         {"url": "/estrategias-examen/que-es-readiness-assessment-nclex/", "estado": "live"},
         {"url": "/estrategias-examen/cuanto-dura-el-nclex/", "estado": "live"}
       ],
       "estado": "pilar_creado",
-      "volumen_total": "examen nclex 22.200/mes US-es (DataForSEO); GSC 28d: 'examen nclex' 7 imp pos 36, 'nclex que es' 4 imp pos 38, 'ngn meaning nclex' pos 78, 'readiness assessment nclex' pos 59-67",
-      "oportunidad": "Pilar creado el 2026-10-12; satelite 'cuanto dura el examen nclex' publicado el 2026-10-15 (Semrush 2026-10-12). Queda ver en GSC si el pilar recoge las impresiones."
+      "volumen_total": "examen nclex 22200/mes US KD 42 CPC 5.64 (+50% anual) y nclex rn 6600/mes KD 48 (DataForSEO es 2840, 1-dic-2026); GSC nov 3-30: 'nclex' 35 imp pos 10.5 (1 clic), 'nclex que es' 39 imp pos 12.4, 'que es el nclex en estados unidos' 5 imp pos 4.8, 'nclex rn' 23 imp pos 2-3 (0 clics: title/description por mejorar)",
+      "oportunidad": "El pilar ya rankea en la primera pagina de varias variantes pero sin clics (0 en 39 imp de 'nclex que es'): refresh de titles/descriptions cuando pase la regla de 28 dias. 'nclex rn' pos 2-3 con 6600/mes es el hueco de CTR mas grande del sitio."
     },
     {
       "cluster": "CGFNS y evaluacion de titulo para enfermeros extranjeros",
@@ -33,11 +34,12 @@
         {"url": "/proceso-licencia-homologacion/homologar-titulo-enfermeria-usa/", "estado": "live"},
         {"url": "/proceso-licencia-homologacion/como-obtener-att-nclex/", "estado": "live"},
         {"url": "/proceso-licencia-homologacion/que-es-visascreen-cgfns/", "estado": "live"},
-        {"url": "/proceso-licencia-homologacion/cvs-new-york-enfermeria/", "estado": "live"}
+        {"url": "/proceso-licencia-homologacion/cvs-new-york-enfermeria/", "estado": "live"},
+        {"url": "/proceso-licencia-homologacion/que-es-cgfns-y-visascreen/", "estado": "planned (1-dic-2026)"}
       ],
       "estado": "completo",
-      "volumen_total": "cgfns 8.100/mes US KD 13 CPC $14,45 (DataForSEO, sept 2026); cgfns login 4.400; cgfns international 2.400; trumerit cgfns 880 (+81% anual); cgfns visascreen 140",
-      "oportunidad": "Cluster completo: pilar + 6 satelites. Los 2 satelites faltantes (VisaScreen y CVS-NY) se publicaron el 2026-10-15 y el pilar ya enlaza a los 6. Monitorear impresiones GSC de 'visascreen' y 'cvs new york'."
+      "volumen_total": "cgfns 6600/mes US KD 3 CPC 23.94 -18% mensual (DataForSEO es 2840, 1-dic-2026); att nclex 480/mes +86% anual; SERP 'que es cgfns' sin respuestas hispanas de calidad (1-dic)",
+      "oportunidad": "Nuevo satelite planned que-es-cgfns-y-visascreen (1-dic) cubre el hueco de SERP hispana de la consulta simple; att nclex subio 320->480/mes y el articulo como-obtener-att-nclex sigue fuera del top-10 (GSC nov: 'att nclex' pos 70, 2 imp): candidato a refresh en enero."
     },
     {
       "cluster": "Requisitos NCLEX por estado (hub de los 50 estados)",
@@ -47,8 +49,8 @@
         {"url": "/examen-nclex/requisitos/<50 estados>/", "estado": "live"}
       ],
       "estado": "pilar_creado",
-      "volumen_total": "Pendiente de medir con DataForSEO por estado; GSC 28d sin impresiones del cluster (ventana 2026-09-16 a 2026-10-13)",
-      "oportunidad": "Los 50 estados ya existen. Reforzar solo FL CA NY TX AZ GA MA segun memoria 6fef6e5a. Sin pilar nuevo necesario esta ejecucion."
+      "volumen_total": "GSC nov 3-30: 'nclex florida' 8 imp pos 40, 'california nclex' 2 imp pos 37, 'requisitos estudiar enfermeria florida' 2 imp pos 23.5; referencia 1-nov: requisitos nclex 30/mes KD 26 CPC 12.34",
+      "oportunidad": "El refresh planned del hub con tabla de estados y FAQ Florida/California/Texas (reintento 2026-12-06) es la palanca; Florida es el estado con senal GSC mas alta y sin respuesta en top-8 del SERP (verificado 1-dic)."
     },
     {
       "cluster": "Costos y fechas del examen (cuanto cuesta, fechas, Pearson VUE, ATT)",
@@ -61,32 +63,35 @@
         {"url": "/proceso-licencia-homologacion/como-obtener-att-nclex/", "estado": "live"}
       ],
       "estado": "planned",
-      "volumen_total": "2 de las 7 palabras objetivo ('cuanto cuesta el nclex', 'fechas examen nclex'); GSC 28d 4-31 oct: 'fechas examen nclex' 155 imp pos 6.5 CTR 3.87%, 'cuanto cuesta el nclex' 81 imp pos 15; paginas de dinero ya publicadas sin pilar que las una",
-      "oportunidad": "Candidato a pilar proximo: una pagina 'Costos y fechas del NCLEX 2026' que navegue hacia las 4 paginas existentes. PRIORIZADO PARA EL DIA 3 (1-nov-2026): aplicar el refresh de cuanto-cuesta con la tarifa NCSBN 2027 antes de construir el pilar."
+      "volumen_total": "Sin datos de volumen es-US en DataForSEO 1-dic (ni google_ads ni keyword_suggestions devuelven 'cuanto cuesta el nclex' / 'fechas examen nclex'); referencia GSC oct: 81 imp pos 15 y 155 imp pos 6.5; GSC nov no mostro impresiones de estas consultas (ventana 3-30 nov)",
+      "oportunidad": "Fue el prioritario de nov y el refresh NCSBN ya esta aplicado (3-nov). En nov GSC no mostro senal de las dos consultas: re-evaluar el 2026-12-06 con la ventana mas larga antes de invertir mas; el pilar conjunto sigue en espera de esa senal."
     },
     {
       "cluster": "Preparacion y estudio (plan 8 semanas, banco de preguntas, simuladores, Readiness)",
       "pilar_url": "/preparacion-nclex/",
       "pilar_keyword": "preparacion nclex",
       "satelites": [
-        {"url": "/preparacion-nclex/preguntas-practica/", "estado": "live"},
+        {"url": "/preparacion-nclex/preguntas-practica/", "estado": "live (refresh planned, reintento 12-06)"},
         {"url": "/preparacion-nclex/cursos/", "estado": "live"},
         {"url": "/preparacion-nclex/simuladores-examen/", "estado": "live"},
         {"url": "/preparacion-nclex/simuladores-examen/cat/", "estado": "live"},
-        {"url": "/preparacion-nclex/simuladores-examen/readiness-assessment/", "estado": "live"}
+        {"url": "/preparacion-nclex/simuladores-examen/readiness-assessment/", "estado": "live (refresh planned, reintento 12-06)"}
       ],
       "estado": "pilar_creado",
-      "volumen_total": "GSC 28d: 'simulador nclex' 2 imp pos 8, 'nclex readiness assessment' 3 imp pos 59",
-      "oportunidad": "Paginas de producto ya cubren el hub. La cobertura organica de 'simulador nclex' pos 8 sugiere reforzar el satelite CAT/Readiness antes que crear pilares nuevos."
+      "volumen_total": "GSC nov 3-30: 'readiness' 4 imp, 'nclex readiness assessment' 1 imp pos 24, 'readiness check' 3 imp pos 74; nclex readiness assessment 210/mes CPC 5.21 (DataForSEO google_ads es 2840, 1-dic-2026)",
+      "oportunidad": "PRIORITARIO para el dia 3: Archer y UWorld entraron en pos 2-4 de nclex review/prep/study guide en es-US este mes; el refresh de preguntas-practica como diagnostico CAT y el de readiness-assessment defienden el terreno con el diferenciador bilingue."
     },
     {
       "cluster": "Enfermeras por pais (Mexico, Colombia, Puerto Rico, Venezuela)",
       "pilar_url": null,
-      "pilar_keyword": "nclex para enfermeros mexicanos / colombianos / puertorriquenos",
-      "satelites": [],
-      "estado": "planned",
-      "volumen_total": "nclex mexico 10/mes, nclex puerto rico 30/mes, nclex colombia sin dato (DataForSEO US-es, sept 2026): volumen bajo en EE.UU.",
-      "oportunidad": "Baja prioridad: volumen por pais es minimo en la geografia US. Revisar con datos de Mexico/PR (GSC geo) antes de crear contenido; no esta confirmado por datos esta ejecucion."
+      "pilar_keyword": "nclex para enfermeros mexicanos / puertorriquenos",
+      "satelites": [
+        {"url": "/proceso-licencia-homologacion/nclex-puerto-rico/", "estado": "planned (1-dic-2026)"},
+        {"url": "/proceso-licencia-homologacion/nclex-para-enfermeros-mexicanos/", "estado": "planned (1-dic-2026)"}
+      ],
+      "estado": "pilar_creado",
+      "volumen_total": "nclex puerto rico 30/mes KD 43 CPC 1.87 (DataForSEO es 2840, 1-dic-2026); nclex mexico 10/mes; SERP es-MX de 'nclex para enfermeros mexicanos' sin sitio hispano que responda (1-dic); GSC nov: 'nclicex exam for mexican nurses' pos 10 (2 imp)",
+      "oportunidad": "Actualizado 1-dic: de 'baja prioridad' a activo con 2 items planned — la SERP hispana de PR y MX esta vacia y los items cumplen las 3 condiciones. Pilar conjunto solo cuando los 2 satelites esten vivos y con senal GSC."
     }
   ]
 }
