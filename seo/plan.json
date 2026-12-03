@@ -375,7 +375,7 @@
       "condiciones_cumplidas": {"serp_espanol_debil": "SERP es-US 1-dic-2026: cero competidores hispanos en organico (Facebook/YouTube/comercio)", "datos_verificables": "vol 30 + KD 43 + CPC 1.87 (DataForSEO 1-dic-2026)", "lleva_a_dinero": "CTA a /prueba-gratis/"},
       "origen": "nicho hispano (MX/CO/PR/VE)",
       "angulo": "Guia de presentacion del NCLEX en Puerto Rico: junta de enfermeria de PR, Pearson VUE, tarifa USD 200 antes del 1-feb-2027 (USD 350 despues, regla de fecha de registro NCSBN) y preparacion bilingue; sin solaparse con paginas de estados (PR no esta en states.mjs, verificado).",
-      "backlinks": {"published_since_last_exchange": 4, "log": []},
+      "backlinks": {"published_since_last_exchange": 7, "log": ["2026-12-03: sin socios disponibles (mentions type=backlink = 0 filas); los articulos publicados el 3-dic heredan el contador del pilar"]},
       "edits": [],
       "indexation": [],
       "cannibalization": ["1-dic-2026: sin pagina PR en states.mjs ni /requisitos/puerto-rico/ (verificado en repo); sin solapamiento con estados existentes."]
@@ -397,7 +397,7 @@
       "condiciones_cumplidas": {"serp_espanol_debil": "SERP es-MX 1-dic-2026: sin sitio hispano que responda", "datos_verificables": "SERP verificada 1-dic (DataForSEO 2484); volumen a re-medir con Semrush de diciembre", "lleva_a_dinero": "CTA a /prueba-gratis/ y /precios/"},
       "origen": "nicho hispano (MX/CO/PR/VE)",
       "angulo": "Ruta completa del enfermero mexicano: evaluacion de credenciales (CGFNS/TruMerit), Board que acepta CGFNS+ingles, ATT 90 dias, Pearson VUE y tarifa USD 350 desde 1-feb-2027; angulo propio, distinto del articulo global nclex-para-enfermeros-extranjeros (se enlazan entre si).",
-      "backlinks": {"published_since_last_exchange": 4, "log": []},
+      "backlinks": {"published_since_last_exchange": 7, "log": ["2026-12-03: sin socios disponibles (mentions type=backlink = 0 filas); los articulos publicados el 3-dic heredan el contador del pilar"]},
       "edits": [],
       "indexation": [],
       "cannibalization": ["1-dic-2026: nclex-para-enfermeros-extranjeros cubre el global; este item es la ruta Mexico. Angulos distintos, se enlazan."]
@@ -419,7 +419,7 @@
       "condiciones_cumplidas": {"serp_espanol_debil": "SERP es-US 1-dic-2026: sin ninguna respuesta hispana de calidad ni AI Overview", "datos_verificables": "vol 6600 + KD 3 + CPC 23.94 (DataForSEO 1-dic-2026)", "lleva_a_dinero": "CTA a /prueba-gratis/"},
       "origen": "visibilidad IA (hueco de SERP hispana en la consulta simple)",
       "angulo": "Respuesta directa citable: que es CGFNS/TruMerit, tabla de estados que lo exigen, Visascreen para IEN y datos con fuente+fecha; formato que AI Overviews citan. Diferenciado de los satelites CGFNS existentes (formato definicion simple vs detalle de servicio).",
-      "backlinks": {"published_since_last_exchange": 4, "log": []},
+      "backlinks": {"published_since_last_exchange": 7, "log": ["2026-12-03: sin socios disponibles (mentions type=backlink = 0 filas); los articulos publicados el 3-dic heredan el contador del pilar"]},
       "edits": [],
       "indexation": [],
       "cannibalization": ["1-dic-2026: diferenciado de satelites CGFNS existentes y de /estrategias-examen/que-es-readiness-assessment-nclex/ (test interno, no evaluacion de credenciales)."]
