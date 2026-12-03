@@ -1,9 +1,23 @@
 {
-  "_nota": "Registro de deteccion y correccion de canibalizacion de rnnclex.com (Ryze). Ventana GSC: 28 dias, 2026-10-06 a 2026-11-02 (revision 2026-11-03), dimensiones query+page. Umbral: 2+ URLs con 5+ impresiones cada una, o cambio de URL rankeada entre fechas.",
-  "fecha_ultima_revision": "2026-11-03",
+  "_nota": "Registro de deteccion y correccion de canibalizacion de rnnclex.com (Ryze). Ventana GSC: 28 dias, 2026-11-05 a 2026-12-02 (revision 2026-12-03), dimensiones query+page. Umbral: 2+ URLs con 5+ impresiones cada una, o cambio de URL rankeada entre fechas.",
+  "fecha_ultima_revision": "2026-12-03",
   "consultas_revisadas": ["nclex", "examen nclex", "nclex que es", "que es el nclex", "nclex en español", "plan de estudio nclex", "cuanto cuesta el nclex", "cgfns", "fechas examen nclex", "cuanto dura el nclex", "requisitos nclex", "inscribirte al examen nclex", "como ser enfermera en estados unidos"],
   "resumen": "Revision 2026-11-03: sin conflictos nuevos que alcancen el umbral (max 4 imp por URL). Duplicado historico como-inscribirte-al-examen-nclex-en-2025 vs /examen-nclex/inscripcion/ NO alcanza el criterio de redireccion: 0 consultas compartidas en GSC 28d y 3 clics (>=3) en el articulo; se refresca y se enlaza a la pagina de dinero en su lugar.",
   "conflictos": [
+    {
+      "fecha": "2026-12-03",
+      "consulta": "que es cgfns (articulo nuevo vs pilar y satelites CGFNS)",
+      "urls": [
+        "/proceso-licencia-homologacion/que-es-cgfns-y-visascreen/ (nuevo, definicion simple)",
+        "/proceso-licencia-homologacion/cgfns/ (pilar, mapa de guias; GSC 28d: 14 imp, 0 clics, pos 5.5)",
+        "/proceso-licencia-homologacion/que-es-cgfns-ces-professional-report/ (satelite CES; 11 imp)",
+        "/proceso-licencia-homologacion/que-es-visascreen-cgfns/ (satelite VisaScreen; 4 imp)"
+      ],
+      "ganadora": "ninguna (sin conflicto accionable)",
+      "criterio": "GSC 28d (2026-11-05 a 2026-12-02): ninguna consulta compartida con 2+ URLs a 5+ imp; el articulo nuevo cubre la intencion definicional simple ('que es cgfns' 6600/mes, KD 3) mientras el pilar es mapa de guias y los satelites son detalle de servicio; los 4 se enlazan entre si con anchors descriptivos",
+      "accion": "NO redirect. Articulo nuevo publicado con angulo diferenciado; enlaza al pilar y a los 2 satelites.",
+      "resultado": "intenciones separadas (definicion simple vs mapa vs detalle CES vs detalle VisaScreen)"
+    },
     {
       "fecha": "2026-11-03",
       "consulta": "inscripcion examen nclex (articulo 2025 vs pagina de dinero)",
