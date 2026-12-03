@@ -1,6 +1,7 @@
 {
   "_nota": "Plan de articulos SEO de rnnclex.com (Ryze). Estados: planned | writing | published | merged. Las tareas de publicacion (lunes/jueves) toman items 'planned' y los escriben; NO marcar aqui lo que otra tarea este escribiendo. Actualizado 2026-11-03 por Ryze (tarea de publicacion): 2 articulos nuevos publicados (plan-estudio-nclex-4-semanas, como-ser-enfermera-en-estados-unidos), 2 refresh aplicados (cuanto-cuesta: firma E-E-A-T + fuente NCSBN; como-inscribirte-2025: titulo 2026, tarifa 2027, firma y enlaces, sin redirect — ver cannibalization.json). Sin pilar nuevo: ningun cluster con 5+ satelites publicados. Backlinks: 4 articulos publicados desde el ultimo intercambio y sin socios disponibles (list_objects mentions type=backlink devolvio 0 filas) — no se inserto enlace de socio; el 3er articulo de la cuenta debe llevarlo cuando haya socio. Evaluacion 90 dias en la clave 'evaluacion_90_dias'.",
   "nota_corrida_2026-12-01": "Tarea mensual dia 1 Investigacion (Ryze): 3 items planned NUEVOS al final de 'pendientes' (nclex-puerto-rico, nclex-para-enfermeros-mexicanos, que-es-cgfns-y-visascreen; total planned 9, limite 12). Falta informe de Semrush de diciembre 2026: keywords medidos con DataForSEO (es-US 2840 y es-MX 2484, 1-dic-2026). Cubren 3 de 7 palabras objetivo (puerto rico, mexico, cgfns); las otras 4 ya tienen items planned/refresh existentes. Los 3 cumplen las 3 condiciones de la politica (SERP es debil, datos verificables, CTA a pagina de dinero). Competencia y clusters en seo/competitors.json y seo/clusters.json.",
+  "nota_corrida_2026-12-03": "Tarea de publicacion (Ryze, 3-dic): 3 items planned publicados (que-es-cgfns-y-visascreen, nclex-puerto-rico, nclex-para-enfermeros-mexicanos; volumen maximo respetado, sin 4o item con los datos de nov-dic). Sin pilar nuevo: ningun cluster con 5+ satelites publicados. Canibalizacion revisada (cannibalization.json 3-dic, GSC 28d 5-nov a 2-dic): sin conflictos accionables. Backlinks: sin socios disponibles (mentions type=backlink = 0 filas); contador queda en 7. Evaluacion 90 dias actualizada en evaluacion_90_dias (fecha 2026-12-03): 2 cumplen, 4 underperforming.",
   "edits": [
     {
       "url": "/preparacion-nclex/preguntas-practica/",
@@ -131,6 +132,20 @@
     }
   ],
   "evaluacion_90_dias": {
+    "fecha": "2026-12-03",
+    "ventana_gsc": "2026-11-05 a 2026-12-02 (28 dias), fuente: GSC searchAnalytics por page",
+    "criterio": "articulo publicado hace >=90 dias (antes del 2026-09-05); underperforming con <10 impresiones en los 28 dias",
+    "articulos": [
+      {"url": "/estrategias-examen/que-es-el-next-generation-nclex/", "fecha_publicacion": "2025-06-21", "impresiones_28d": 17, "clics_28d": 0, "resultado": "cumple"},
+      {"url": "/estrategias-examen/es-bueno-sacar-80-en-el-nclex/", "fecha_publicacion": "2025-08-11", "impresiones_28d": 10, "clics_28d": 0, "resultado": "cumple (justo, en el limite)"},
+      {"url": "/estrategias-examen/como-pasar-el-nclex/", "fecha_publicacion": "2025-08-11", "impresiones_28d": 3, "clics_28d": 0, "resultado": "underperforming"},
+      {"url": "/proceso-licencia-homologacion/cuantas-veces-se-puede-hacer-el-nclex/", "fecha_publicacion": "2025-08-12", "impresiones_28d": 0, "clics_28d": 0, "resultado": "underperforming (sin datos en GSC en la ventana)"},
+      {"url": "/proceso-licencia-homologacion/como-inscribirte-al-examen-nclex-en-2025/", "fecha_publicacion": "2025-11-14", "impresiones_28d": 0, "clics_28d": 0, "resultado": "underperforming (refresh aplicado 2026-11-03; re-evaluar)"},
+      {"url": "/estrategias-examen/desbloquea-el-exito-en-el-nclex-guia-definitiva-de-libros-y-estrategias-de-estudio/", "fecha_publicacion": "2025-10-26", "impresiones_28d": 0, "clics_28d": 0, "resultado": "underperforming"}
+    ],
+    "regla_aplicada": "Se mantiene: no escribir mas articulos del estilo 'desbloquea el exito / guia definitiva'; el estilo vigente es el de oct-dic (respuesta directa, tabla, FAQ, firma Alejandra Barreto)."
+  },
+  "evaluacion_90_dias_legacy_2026-11-03": {
     "fecha": "2026-11-03",
     "ventana_gsc": "2026-10-06 a 2026-11-02 (28 dias), fuente: GSC searchAnalytics por page + inspectUrl",
     "criterio": "articulo publicado hace >=90 dias (antes del 2026-08-05); underperforming con <10 impresiones en los 28 dias",
