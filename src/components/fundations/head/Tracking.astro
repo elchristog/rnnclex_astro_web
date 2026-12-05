@@ -1,5 +1,9 @@
 ---
-// Medicion unica de rnnclex: GA4 + Meta (solo si hay pixel propio) + Google Ads (solo si hay cuenta propia).
+// Medicion unica de rnnclex: GA4 + Meta (solo si hay pixel propio) + Google Ads (solo si hay cuenta propia) + pixel Ryze.
+// PageSpeed movil (dic-2026): los scripts de terceros (gtag.js, fbevents.js, px.js) se DIFIEREN: los comandos
+// gtag()/fbq() se encolan al instante (dataLayer / fbq.queue) y se envian en cuanto el script carga.
+// Carga = primera interaccion (scroll, toque, tecla, mouse), o 4 s despues de 'load', o al salir de la pagina.
+// Mismos IDs, mismos eventos, mismo orden; solo cambia CUANDO se descargan los scripts.
 import { site } from "@/data/site.mjs";
 
 const cfg = {
@@ -10,9 +14,9 @@ const cfg = {
   appHosts: site.appHosts,
   price: site.offer.price,
   currency: site.offer.currency,
+  ryzePx: "https://px.get-ryze.ai/px.js?key=rz_pk_e473d2562deb6586aba4f11f97ad6f78",
 };
 ---
-<script is:inline async src={"https://www.googletagmanager.com/gtag/js?id=" + site.ga4Id}></script>
 <script is:inline define:vars={{ cfg }}>
   window.RNN = cfg;
   window.dataLayer = window.dataLayer || [];
@@ -24,13 +28,40 @@ const cfg = {
   if (cfg.ads) { gtag('config', cfg.ads); }
 
   if (cfg.pixel) {
-    !function(f,b,e,v,n,t,s){
+    // Stub oficial de Meta (sin descargar fbevents.js todavia): encola init y PageView.
+    !function(f){
+      var n;
       if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
-      t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)
-    }(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    }(window);
     fbq('init', cfg.pixel);
     fbq('track', 'PageView');
   }
+
+  var started = false;
+  var EVENTS = ['scroll', 'pointerdown', 'touchstart', 'keydown', 'mousemove'];
+  function addScript(src) {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = src;
+    document.head.appendChild(s);
+  }
+  function loadThirdParty() {
+    if (started) return;
+    started = true;
+    EVENTS.forEach(function (e) { window.removeEventListener(e, loadThirdParty, { passive: true }); });
+    document.removeEventListener('visibilitychange', onHide);
+    window.removeEventListener('pagehide', loadThirdParty);
+    addScript('https://www.googletagmanager.com/gtag/js?id=' + cfg.ga4);
+    if (cfg.pixel) addScript('https://connect.facebook.net/en_US/fbevents.js');
+    addScript(cfg.ryzePx);
+  }
+  function onHide() { if (document.visibilityState === 'hidden') loadThirdParty(); }
+  EVENTS.forEach(function (e) { window.addEventListener(e, loadThirdParty, { passive: true }); });
+  document.addEventListener('visibilitychange', onHide);
+  window.addEventListener('pagehide', loadThirdParty);
+  function schedule() { setTimeout(loadThirdParty, 4000); }
+  if (document.readyState === 'complete') schedule();
+  else window.addEventListener('load', schedule);
 </script>
 <script is:inline src="/js/rnn-events.js" defer></script>
