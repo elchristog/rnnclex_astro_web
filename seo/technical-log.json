@@ -1,5 +1,22 @@
 [
   {
+    "fecha": "2026-12-06",
+    "hallazgos": [
+      "R4 CLS /precios/ (plan organico 27-nov a 27-dic): PageSpeed API v5 no accesible desde este entorno (5 intentos web_fetch fallidos, googleapis bloqueado); se midio con Lighthouse 13.4.0 movil emulado (DataForSEO on_page/lighthouse, misma metodologia Lighthouse). Nota: puntajes Lighthouse puro no son identicos a PageSpeed API v5, comparable pero no clonico",
+      "CLS /precios/ = 0 en las 3 corridas ANTES (0,0 / 0,0 / 0,0; meta <0,1 ya cumplida). layout-shift-elements y cls-culprits-insight VACIOS en las 3 corridas: R1-R3 ya arreglaron el salto (PR #56 unido 2026-12-05: hoja Google Fonts con display=optional + preload, sin re-acomodo de texto)",
+      "Puntaje movil mediana /precios/ ANTES = 92 (98/92/92), meta >=95 no cumplida. Causa restante unica: hoja Google Fonts como render-blocking (Lighthouse render-blocking-insight: ahorro estimado 720 ms; LCP observado 1,8-2,7 s; FCP = LCP en las 3 corridas)",
+      "Linea base home ANTES: puntaje 99, CLS 0, LCP 1,8 s, TBT 0 ms (1 corrida, contingencia) - mismo freno de fuente, sin cambios en esta corrida",
+      "Linea base /prueba-gratis/ ANTES: no medida (2 corridas fallidas en Lighthouse); contingencia con checks de Git: sin cambios en BaseHead/Fonts/precios desde PR #56, home sin cambios desde su ultimo deploy",
+      "Autohospedaje de Poppins (via que quita el render-blocking sin tocar el render): NO aplicado esta corrida. La conexion de esta corrida no puede subir binarios .woff2 (5 archivos, 8-40 KB) al repo, y el CSS de Google Fonts no es legible desde las herramientas (web_fetch bloqueado por googleapis; custom_js de DataForSEO sin fetch). Queda preparado para la corrida siguiente", "Riesgo ya revisado para la corrida siguiente: los .woff2 (300-700) son latin-only y unicode-range los deja dormidos en paginas sin esos caracteres; con display=optional (ya en uso) un .woff2 perdido no re-acomoda texto"
+    ],
+    "cambios": [],
+    "dudas": [
+      "Paso siguiente R5 (no repetir R4): (1) descargar localmente los 5 .woff2 de la hoja de /precios/ (pesos 300,400,500,600,700 + latin/latin-ext), (2) subirlos a public/fonts/, (3) crear src/pages/fonts.poppins.css.ts con @font-face al estilo Google Fonts (mismos unicode-range, font-display: optional), (4) sustituir la hoja de Fonts.astro SOLO en /precios/ por el CSS interno en <style is:inline>, dejando la hoja de Google en todas las demas paginas, (5) medir /precios/, home y /prueba-gratis/ igual que en R4 (mediana de 3) y revertir si cualquiera empeora. Esperado: quita el render-blocking y sube el puntaje de 92 a ~95-98", "La hoja Google Fonts sigue sirviendo a la home y a /prueba-gratis/: su puntaje puede mejorar con el mismo paso, pero fuera del alcance R4",
+      "Mediciones siguientes pueden usar la misma ruta Lighthouse/DataForSEO: una corrida = 1-2 min por pagina"
+    ],
+    "punto_humano": "Ninguno. Los .woff2 se pueden descargar con cualquier navegador desde la pestana Network en /precios/ (filtro Font) o con el ejemplo completo en fonts.google.com/specimen/Poppins (licencia OFL, sin restriccion de distribucion)"
+  },
+  {
     "fecha": "2026-11-12",
     "hallazgos": [
       "Punto 8 (paginas de estado): los 48 wp (todos menos west-virginia y wyoming, que no tienen wp) llevaban 'Board of Nursing de Florida' en el 2o testimonio; corregido a 'requisitos del Board of Nursing' en los 47 no-Florida",
