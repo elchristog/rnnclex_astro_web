@@ -1,9 +1,9 @@
 ---
-title: "¿Cuánto cuesta el NCLEX 2027? $200 hasta ene-2027, $350 después + total ~$550"
-seoTitle: "¿Cuánto cuesta el NCLEX 2027? $200 hasta ene-2027, $350 después + total ~$550"
-description: "Tarifa Pearson VUE: USD 200 si tu registro queda antes del 1-feb-2027; USD 350 desde esa fecha. Junta estatal $40–$350, CBC $30–$75. Prep por USD 19 al mes en rnnclex.com."
+title: "¿Cuánto cuesta el NCLEX? Tarifa 2027: $200 → $350 el 1-feb (NCSBN)"
+seoTitle: "¿Cuánto cuesta el NCLEX? $200 → $350 el 1-feb-2027 (NCSBN)"
+description: "Tarifa Pearson VUE: USD 200 si tu registro queda antes del 1-feb-2027; USD 350 desde esa fecha. Junta estatal y CBC aparte. Desglose completo paso a paso."
 date: "2025-08-12T10:29:13"
-updated: "2026-11-03T09:30:00"
+updated: "2026-12-08T09:00:00"
 section: "proceso-licencia-homologacion"
 slug: "cuanto-cuesta-el-nclex"
 flags: []
@@ -13,11 +13,13 @@ faqs: [{"question":"¿Cuánto cuesta el examen NCLEX-RN en 2027?","answer":"La t
 
 * * *
 
-**Escrito por:** [Alejandra Barreto, RN, BSN](https://rnnclex.com/equipo/), Líder del Programa rnnclex | **Última actualización:** 3 de noviembre de 2026
+**Escrito por:** [Alejandra Barreto, RN, BSN](https://rnnclex.com/equipo/), Líder del Programa rnnclex | **Última actualización:** 8 de diciembre de 2026
 
 Antes de pagar la tarifa de registro del examen, practica con preguntas de muestra gratis (inglés y español).
 
 [Prueba preguntas de muestra gratis →](/preparacion-nclex/preguntas-practica/)
+
+**Respuesta directa:** la tarifa de registro del NCLEX con Pearson VUE es **USD 200 si tu registro queda antes del 1-feb-2027** (se cobra según la fecha de registro, no la del examen) y **USD 350 desde esa fecha**. Sumando la solicitud a tu junta estatal y la verificación de antecedentes, el primer intento te cuesta **~USD 400 antes del 1-feb-2027 y ~USD 550 desde esa fecha**.
 
 Planificar tu camino para convertirte en enfermero/a registrado/a en Estados Unidos implica un paso financiero crucial: entender **cuánto cuesta el NCLEX**. Si bien existe una tarifa de examen principal que casi todos conocen, el costo total para obtener tu licencia es, en realidad, una suma de varios componentes. Es por esto que conocer el panorama completo es fundamental para tu presupuesto.
 
@@ -44,6 +46,8 @@ Aquí es donde muchos candidatos se sorprenden. La tarifa de registro es solo un
 
 -   **🌍 Programación Internacional:** Si presentas el examen fuera de EE. UU., Canadá o Australia, debes sumar una tarifa adicional de aproximadamente **$150 USD**.
 -   **📊 Servicio de Resultados Rápidos:** Si la ansiedad te consume y deseas ver tus resultados no oficiales 48 horas después del examen, puedes usar el "Quick Results Service" por un costo de **$7.95 USD**.
+
+*Fuentes: las tarifas de junta estatal y de antecedentes son solo de referencia; consulta siempre el sitio oficial de tu junta de enfermería.*
 
 * * *
 
