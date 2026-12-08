@@ -80,8 +80,8 @@ En resumen, cada uno de estos **libros para el NCLEX** tiene un propósito. La c
 ¿Abrumado por libros densos en inglés? En [**rnnclex.com**](https://rnnclex.com/), hemos creado una solución superior: una **biblioteca digital con más de 400 guías de estudio concisas, directas y completamente en español**, integradas en nuestra plataforma inteligente.
 
 -   ✅ **En tu Idioma:** Aprende sin la barrera del idioma.
--   ✅ **Concisas y Enfocadas:** Directo a la información clave. Directo a la información clave.
--   ✅ **Integradas con IA:** La plataforma te recomendecomendada automáticamente la guía que necesitas basándose en las preguntas que fallas.
+-   ✅ **Concisas y Enfocadas:** Directo a la información clave.
+-   ✅ **Integradas con IA:** La plataforma te recomienda automáticamente la guía que necesitas basándose en las preguntas que fallas.
 -   ✅ **Accesibles en la App:** Toda la biblioteca en tu bolsillo.
 
 Esta herramienta personaliza tu estudio como ningún libro tradicional puede hacerlo.
