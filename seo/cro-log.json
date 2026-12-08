@@ -19,6 +19,18 @@
     "cambio": "CRO: (1) CTA fijo 'Empezar por USD 19/mes' visible mientras se hace scroll en movil (barra inferior, tactil >=44px, contraste AA); (2) aviso de urgencia de la tarifa oficial NCSBN (USD 200 hasta el 1-feb-2027, USD 350 despues, segun fecha de registro) enlazado a /proceso-licencia-homologacion/cuanto-cuesta-el-nclex/; (3) title y description nuevos con la oferta al inicio. Diseno: jerarquia del precio (USD grande, /mes secundario) y foco AA en todos los CTA.",
     "metrica_antes": { "bounce": 0.74, "tasa_paso": "view_pricing->signup sitio: 115/368 = 31% (28d, 11 oct-7 nov); sesiones /precios/: 218, 4 signup y 0 purchase desde esa entrada" },
     "evaluar_el": "2026-11-22",
-    "resultado": "pendiente"
+    "resultado": {
+      "evaluado": "2026-12-08",
+      "veredicto": "no revertir: los view_pricing y signup cayeron en el sitio completo (368→156 view_pricing, 112→56 signup), pero es un efecto del cambio de mix: Paid Social (Meta) bajó 50% por pausa de campañas y signup estaba inflado ~3.8x hasta el 4-nov (corregido en PR #28); no hay señal de regresión atribuible al cambio de /precios/.",
+      "datos": "GA4 28d 11-10→7-nov: 218 sesiones a /precios/, 4 signup, 0 purchase desde esa entrada; GA4 28d 10-11→7-12: view_pricing 156, signup 56, start_trial 56, purchase 1 en el sitio completo."
+    }
+  },
+  {
+    "fecha": "2026-12-08",
+    "pagina": "/prueba-gratis/",
+    "hipotesis": "Es la página de entrada con mayor abandono del embudo: 89 sesiones de entrada en 28d (55 orgánico + 34 Paid Social), con solo 1 signup, 0 view_pricing y 0 start_trial (GA4 28d 10-nov→7-dic, excluyendo signup inflado por PR #28). En móvil el visitante que hace scroll pierde el CTA (solo uno, arriba) y al final de la página no hay enlace al siguiente paso.",
+    "cambio": "CRO: (1) CTA fijo 'Empezar gratis con Google' visible mientras se hace scroll en móvil (barra inferior, táctil >=44px, contraste AA); (2) enlace 'siguiente paso' al final de la página hacia /precios/ con ancla de precio (data-cta precios-desde-prueba-cierre). Diseño: padding inferior de la sección final en móvil para que el CTA fijo no tape el contenido, contraste AA mantenido.",
+    "metrica_antes": { "sesiones_entrada_28d": 89, "signup": 1, "view_pricing": 0, "start_trial": 0 },
+    "evaluar_el": "2026-12-22"
   }
 ]
