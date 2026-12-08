@@ -4,6 +4,60 @@
   "nota_corrida_2026-12-03": "Tarea de publicacion (Ryze, 3-dic): 3 items planned publicados (que-es-cgfns-y-visascreen, nclex-puerto-rico, nclex-para-enfermeros-mexicanos; volumen maximo respetado, sin 4o item con los datos de nov-dic). Sin pilar nuevo: ningun cluster con 5+ satelites publicados. Canibalizacion revisada (cannibalization.json 3-dic, GSC 28d 5-nov a 2-dic): sin conflictos accionables. Backlinks: sin socios disponibles (mentions type=backlink = 0 filas); contador queda en 7. Evaluacion 90 dias actualizada en evaluacion_90_dias (fecha 2026-12-03): 2 cumplen, 4 underperforming.",
   "edits": [
     {
+      "url": "/proceso-licencia-homologacion/cuanto-cuesta-el-nclex/",
+      "fecha": "2026-12-08",
+      "tipo": "on-page CTR (Ryze, pagina de dinero GSC)",
+      "ventana_gsc": "2026-11-10 a 2026-12-07",
+      "antes": { "impresiones": 40, "clics": 0, "posicion": 13.4, "ctr": 0, "title": "¿Cuánto cuesta el NCLEX 2027? $200 hasta ene-2027, $350 después + total ~$550" },
+      "despues": { "title": "¿Cuánto cuesta el NCLEX? Tarifa 2027: $200 → $350 el 1-feb (NCSBN)", "description": "Tarifa Pearson VUE: USD 200 si tu registro queda antes del 1-feb-2027; USD 350 desde esa fecha. Junta estatal y CBC aparte. Desglose completo paso a paso.", "cambios": "respuesta directa con la tarifa en las 2 primeras lineas, fecha visible 8-dic-2026, fuente NCSBN ya enlazada verificada en vivo. Title <=60 chars con la consulta al inicio." },
+      "evaluar_el": "2027-01-05"
+    },
+    {
+      "url": "/estrategias-examen/que-es-el-nclex/",
+      "fecha": "2026-12-08",
+      "tipo": "on-page CTR (Ryze, mayor impresiones del sitio en GSC 28d)",
+      "ventana_gsc": "2026-11-10 a 2026-12-07",
+      "antes": { "impresiones": 266, "clics": 3, "posicion": 8.6, "ctr": 0.011, "title": "¿Qué es el NCLEX-RN? Guía completa en español" },
+      "despues": { "title": "¿Qué es el NCLEX? El examen para ejercer como enfermero/a en EE. UU.", "description": "El NCLEX-RN es el examen de licencia de enfermería en EE. UU. Qué es, formato CAT y NGN, 85–150 preguntas y cómo prepararte bilingüe. Empieza tu prueba gratis.", "cambios": "respuesta directa en las 2 primeras lineas; consulta principal 'que es el nclex' al inicio del title." },
+      "evaluar_el": "2027-01-05"
+    },
+    {
+      "url": "/recursos-nclex/libros-y-guias/ (articulo desbloquea-el-exito...)",
+      "fecha": "2026-12-08",
+      "tipo": "on-page CTR + E-E-A-T (Ryze)",
+      "ventana_gsc": "2026-11-10 a 2026-12-07",
+      "antes": { "impresiones": 44, "clics": 0, "posicion": 7.4, "ctr": 0, "title": "Desbloquea el Éxito en el NCLEX: Guía Definitiva de Libros y Estrategias de Estudio" },
+      "despues": { "title": "Libros para el NCLEX: Saunders, Kaplan y estrategias de estudio", "description": "Qué libros de NCLEX valen la pena y cómo usarlos: Saunders como enciclopedia, Kaplan para estrategia y banco de preguntas. Incluye +400 guías en español.", "cambios": "firma corregida a Alejandra Barreto con enlace a /equipo/ (antes Martinez a /quienes-somos/), enlace de anuncios de Google (tag googhydr) eliminado del cuerpo, fecha visible 8-dic-2026." },
+      "evaluar_el": "2027-01-05"
+    },
+    {
+      "url": "/examen-nclex/fechas/ (re-evaluacion de la edicion del 17-oct)",
+      "fecha": "2026-12-08",
+      "tipo": "evaluacion (Ryze, ventana >=28 dias)",
+      "ventana_gsc": "2026-11-10 a 2026-12-07",
+      "antes": { "impresiones": 45, "clics": 1, "posicion": 15.7, "ctr": 0.022 },
+      "despues": { "veredicto": "mantener: la posicion mejoro a 12.0 y las impresiones bajan en la ventana desplazada (26 imp, 0 clics, muestra de menos de 1 clic de diferencia); no se puede atribuir empeoro a la edicion con n=26. Reevaluar 2027-01-05." },
+      "evaluar_el": "2027-01-05"
+    },
+    {
+      "url": "/preparacion-nclex/preguntas-practica/ (re-evaluacion de la edicion del 8-nov)",
+      "fecha": "2026-12-08",
+      "tipo": "evaluacion (Ryze, ventana >=28 dias)",
+      "ventana_gsc": "2026-11-10 a 2026-12-07",
+      "antes": { "impresiones": 48, "clics": 1, "ctr": 0.021 },
+      "despues": { "veredicto": "mantener: 28 imp y 1 clic en la ventana desplazada (mismo 1 clic que antes de la edicion); sin empeoro en clics. Reevaluar 2027-01-05." },
+      "evaluar_el": "2027-01-05"
+    },
+    {
+      "url": "/blog/ (re-evaluacion de la edicion del 8-nov)",
+      "fecha": "2026-12-08",
+      "tipo": "evaluacion (Ryze, ventana >=28 dias)",
+      "ventana_gsc": "2026-11-10 a 2026-12-07",
+      "antes": { "impresiones": 28, "clics": 0 },
+      "despues": { "veredicto": "mantener: 24 imp y 0 clics (sin clics antes ni despues); sin cambio atribuible. Reevaluar 2027-01-05." },
+      "evaluar_el": "2027-01-05"
+    },
+    {
       "url": "/preparacion-nclex/preguntas-practica/",
       "fecha": "2026-11-08",
       "tipo": "on-page CTR (Ryze, refresh pendiente del plan dia 8)",
