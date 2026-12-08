@@ -1,15 +1,15 @@
 {
-  "ultima_auditoria": "2026-11-08",
+  "ultima_auditoria": "2026-12-08",
   "paginas_revisadas": [
     {
       "url": "/quienes-somos/",
-      "estado": "ok",
-      "hallazgos": "Marca independiente declarada en la pagina; sin menciones a Enfermera en Estados Unidos ni a ex-miembros del equipo."
+      "estado": "hallazgo (8-dic, auditoria en vivo)",
+      "hallazgos": "La version EN VIVO (?cb=20261208x) menciona 'Enfermera en Estados Unidos LLC' como entidad legal de la marca. La version en main del repo esta limpia: probablemente cache del despliegue (marcar para re-verificar en la proxima corrida). No se edito: la politica no obliga a quitar esa mencion y es decision del cliente si se retira de la pagina."
     },
     {
       "url": "/equipo/",
-      "estado": "ok",
-      "hallazgos": "Alejandra Barreto, RN, BSN, Lider del Programa rnnclex: nombre, foto, cargo y credenciales presentes. Christian Gonzalez (CEO) y Alejandra Martinez (cofundadora) correctos."
+      "estado": "ok (re-verificado 8-dic en vivo)",
+      "hallazgos": "Alejandra Barreto, RN, BSN, Lider del Programa rnnclex: nombre, foto, cargo y credenciales presentes. Christian Gonzalez (CEO) y Alejandra Martinez (cofundadora) correctos. Re-verificado en vivo (?cb=20261208x): sin Bingley Ortiz ni Andres Cruz (la version en cache que los mostraba ya no es la que sirve Cloudflare/Cloud Run)."
     },
     {
       "url": "articulos (ProseLayout)",
@@ -28,13 +28,13 @@
     },
     {
       "url": "busqueda 'Bingley' / 'Andres Cruz' en sitio y repo",
-      "estado": "ok",
-      "hallazgos": "0 resultados en contenido, schema, autores o paginas de equipo. Restan solo 2 archivos de imagen sin uso en public/ (recreo-4.png, recreo-5.png) que no se sirven en ninguna pagina."
+      "estado": "ok (re-verificado 8-dic)",
+      "hallazgos": "0 resultados en contenido, schema, autores o paginas de equipo. Busqueda en el repo (search/code en main) y en la pagina /equipo/ en vivo (?cb=20261208x): limpios."
     },
     {
       "url": "verificacion externa",
       "estado": "punto humano",
-      "hallazgos": "1) La pagina de LinkedIn de rnnclex sigue publicando posts que llevan a bit.ly/45SidF6 (WhatsApp de otro negocio): no afecta el schema del sitio, pero la marca sigue mezclada alli. 2) LinkedIn rechaza el fetch automatico (999): verificar la URL en un navegador; YouTube igual. 3) La pagina /equipo/ no muestra (o no se verifico) credenciales verificables publicas de Barreto (numero de licencia RN o estado): si el cliente quiere validar E-E-A-T ante Google, anadir el estado de licencia o enlace al board verificable."
+      "hallazgos": "1) La pagina de LinkedIn de rnnclex sigue publicando posts que llevan a bit.ly/45SidF6 (WhatsApp de otro negocio): no afecta el schema del sitio, pero la marca sigue mezclada alli. 2) LinkedIn rechaza el fetch automatico (999): verificar la URL en un navegador; YouTube igual. 3) La pagina /equipo/ no muestra (o no se verifico) credenciales verificables publicas de Barreto (numero de licencia RN o estado): si el cliente quiere validar E-E-A-T ante Google, anadir el estado de licencia o enlace al board verificable. 4) /quienes-somos/ en vivo sigue mostrando 'Enfermera en Estados Unidos LLC' (8-dic): pendiente decision de Christian sobre si se retira de la pagina o si es una copia en cache por refrescar."
     }
   ]
 }
