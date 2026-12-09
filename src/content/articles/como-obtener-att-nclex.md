@@ -1,9 +1,9 @@
 ---
 title: "Cómo obtener el ATT del NCLEX paso a paso (2026)"
-seoTitle: "Cómo obtener el ATT del NCLEX paso a paso 2026"
-description: "ATT (Authorization to Test): qué es, cómo se obtiene tras la elegibilidad del Board y Pearson VUE, validez ~90 días y errores que lo bloquean."
+seoTitle: "ATT NCLEX: qué es y cómo obtenerlo paso a paso 2026"
+description: "ATT NCLEX: el correo de Pearson VUE que te autoriza a agendar el examen. Cómo obtenerlo, validez de ~90 días y los errores que lo bloquean. Empieza gratis."
 date: "2026-09-22T17:43:00"
-updated: "2026-10-11T10:15:00"
+updated: "2026-12-09T14:00:00"
 section: "proceso-licencia-homologacion"
 slug: "como-obtener-att-nclex"
 flags: []
@@ -11,7 +11,7 @@ faqs: [{"question":"¿Cuánto dura el ATT?","answer":"Lo define tu Board of Nurs
 ---
 
 
-**Escrito por:** [Alejandra Barreto, RN, BSN](https://rnnclex.com/equipo/), Líder del Programa rnnclex | **Última actualización:** 11 de octubre de 2026
+**Escrito por:** [Alejandra Barreto, RN, BSN](https://rnnclex.com/equipo/), Líder del Programa rnnclex | **Última actualización:** 9 de diciembre de 2026
 
 El ATT solo sirve si estás listo. Practica preguntas de muestra gratis antes de agendar.
 
