@@ -4,6 +4,24 @@
   "nota_corrida_2026-12-03": "Tarea de publicacion (Ryze, 3-dic): 3 items planned publicados (que-es-cgfns-y-visascreen, nclex-puerto-rico, nclex-para-enfermeros-mexicanos; volumen maximo respetado, sin 4o item con los datos de nov-dic). Sin pilar nuevo: ningun cluster con 5+ satelites publicados. Canibalizacion revisada (cannibalization.json 3-dic, GSC 28d 5-nov a 2-dic): sin conflictos accionables. Backlinks: sin socios disponibles (mentions type=backlink = 0 filas); contador queda en 7. Evaluacion 90 dias actualizada en evaluacion_90_dias (fecha 2026-12-03): 2 cumplen, 4 underperforming.",
   "edits": [
     {
+      "url": "/ (portada)",
+      "fecha": "2026-12-09",
+      "tipo": "on-page CTR (Ryze, R2 SEO base: pagina con mas impresiones elegible del 28d)",
+      "ventana_gsc": "2026-11-11 a 2026-12-08",
+      "antes": { "impresiones": 148, "clics": 4, "posicion": 13.48, "ctr": 0.027, "title": "rnnclex | Preparación NCLEX-RN bilingüe para hispanos" },
+      "despues": { "title": "NCLEX en español: preparación bilingüe para enfermeros | rnnclex", "description": "¿Buscas NCLEX en español? Preparación bilingüe con +3500 preguntas, simuladores CAT y NGN y guía paso a paso, por USD 19 al mes. Empieza tu prueba gratis hoy.", "cambios": "consulta GSC real 'nclex en español' (pos 1 para la portada) al inicio del title; description con gancho, CTA y USD 19/mes." },
+      "evaluar_el": "2027-01-06"
+    },
+    {
+      "url": "/proceso-licencia-homologacion/como-obtener-att-nclex/",
+      "fecha": "2026-12-09",
+      "tipo": "on-page CTR (Ryze, R2 SEO base)",
+      "ventana_gsc": "2026-11-11 a 2026-12-08",
+      "antes": { "impresiones": 42, "clics": 1, "posicion": 15.19, "ctr": 0.024, "title": "Cómo obtener el ATT del NCLEX paso a paso 2026" },
+      "despues": { "title": "ATT NCLEX: qué es y cómo obtenerlo paso a paso 2026", "description": "ATT NCLEX: el correo de Pearson VUE que te autoriza a agendar el examen. Cómo obtenerlo, validez de ~90 días y los errores que lo bloquean. Empieza gratis.", "cambios": "consulta real 'att nclex' al inicio del title; description con respuesta directa y CTA; 'updated' a 9-dic-2026." },
+      "evaluar_el": "2027-01-06"
+    },
+    {
       "url": "/proceso-licencia-homologacion/cuanto-cuesta-el-nclex/",
       "fecha": "2026-12-08",
       "tipo": "on-page CTR (Ryze, pagina de dinero GSC)",
