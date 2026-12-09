@@ -2,6 +2,34 @@
   "_nota": "Registro de cambios obligatorio (regla permanente de Christian, 2026-11-16): toda ejecucion SEO MENSUAL (1-6) ABRE su reporte con este registro: pagina -> cambio -> en vivo (si/no) -> PR o commit. Sin registro la corrida se considera incompleta. Agregar entradas nuevas al inicio de 'ejecuciones'.",
   "ejecuciones": [
     {
+      "fecha": "2026-12-09",
+      "tarea": "R2 SEO base (plan organico 27-nov a 27-dic-2026, aprobado por Christian): reescritura de title/description de las paginas elegibles del top 10 por impresiones (GSC 28d 11-nov a 8-dic), con titulos descongelados desde el dia 8.",
+      "excepcion_aprobada": "Ninguna: titulos descongelados desde 2026-12-08 (regla del 13-nov cumplida). No repite paginas editadas el 8-dic (cuanto-cuesta, que-es-el-nclex, libros-y-guias, prueba-gratis CRO) ni paginas con buen CTR para su posicion.",
+      "pr": "PR de ryze/tecnico-2026-11-12 (3 commits: portada, ATT, registros)",
+      "cambios": [
+        {
+          "pagina": "/ (portada)",
+          "cambio": "title 'NCLEX en espanol: preparacion bilingue para enfermeros | rnnclex' (61 car., consulta GSC 'nclex en espanol' al inicio); description con gancho, CTA y USD 19/mes.",
+          "en_vivo": "por verificar tras el despliegue",
+          "referencia": "commit 5b92e255"
+        },
+        {
+          "pagina": "/proceso-licencia-homologacion/como-obtener-att-nclex/",
+          "cambio": "seoTitle 'ATT NCLEX: que es y como obtenerlo paso a paso 2026' (52 car., consulta real 'att nclex' al inicio); description 160 car. con CTA; fecha 'updated' a 9-dic-2026.",
+          "en_vivo": "por verificar tras el despliegue",
+          "referencia": "commit 21df119f"
+        },
+        {
+          "pagina": "seo/plan.json (edits[])",
+          "cambio": "2 entradas nuevas con ventana GSC, antes/despues y evaluacion el 2027-01-06.",
+          "en_vivo": "no aplica (registro)",
+          "referencia": "commit de registros"
+        }
+      ],
+      "evaluar_el": "2027-01-06 (GSC 28 dias: portada 'nclex en espanol' pos 1 y 'nclex' pos 57; ATT 'att nclex' pos 42, 5 imp)",
+      "nota_articulos": "Politica de contenido: 3 de 4 articulos de diciembre ya publicados el 3-dic (tarea Publicacion). Queda 1 disponible; sin candidato nuevo elegible en esta corrida (los items planned restantes son refreshes de paginas de producto, zona de otras tareas)."
+    },
+    {
       "fecha": "2026-11-20",
       "tarea": "Paquete SEO P1 de la Auditoria SEO de Muse (19-nov): paginas de preguntas por tipo NGN. Pedido y aprobado por Christian; union tras la revision clinica de Alejandra Barreto, RN (confirmada por Christian el 20-nov).",
       "excepcion_aprobada": "Ninguna: son paginas nuevas; no se tocaron titulos ni metas de paginas existentes (congelamiento hasta 2026-12-08). El hub recibio una seccion nueva sin cambiar titulo ni meta.",
