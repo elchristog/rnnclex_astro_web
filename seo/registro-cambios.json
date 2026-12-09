@@ -2,6 +2,35 @@
   "_nota": "Registro de cambios obligatorio (regla permanente de Christian, 2026-11-16): toda ejecucion SEO MENSUAL (1-6) ABRE su reporte con este registro: pagina -> cambio -> en vivo (si/no) -> PR o commit. Sin registro la corrida se considera incompleta. Agregar entradas nuevas al inicio de 'ejecuciones'.",
   "ejecuciones": [
     {
+      "fecha": "2026-12-09",
+      "tarea": "R2 SEO base (plan organico 27-nov a 27-dic-2026, aprobado por Christian): reescritura de title/description de las paginas elegibles del top 10 por impresiones (GSC 28d 2026-11-11 a 2026-12-08), con titulos descongelados desde el dia 8.",
+      "excepcion_aprobada": "Ninguna: titulos descongelados desde 2026-12-08 (cumple la regla del 13-nov). No se repiten paginas editadas el 8-dic (cuanto-cuesta-el-nclex, que-es-el-nclex, libros-y-guias, prueba-gratis CRO) ni paginas con buen CTR para su posicion.",
+      "medicion_gsc": "28d 11-nov a 8-dic: 28 clics / 1.450 impresiones / posicion media 15,54 (GSC, sc-domain:rnnclex.com) vs 28d previos 13-oct a 10-nov: 31 / 1.177 / 13,17. Linea base 21-nov ~13,3. Meta: <=11.",
+      "pr": "PR abierto desde la rama ryze/r2-seo-b-2026-12-09 (rama limpia salida de main 73930b1; la rama conectada tecnico-2026-11-12 tiene historia duplicada del 3-dic y conflicto de merge)",
+      "cambios": [
+        {
+          "pagina": "/ (portada; 148 imp, 4 clics, pos 13,48, CTR 2,7% en la ventana)",
+          "cambio": "title 'NCLEX en español: preparación bilingüe para enfermeros | rnnclex' (61 car., consulta GSC real 'nclex en español' pos 1 al inicio); description con gancho, +3500/CAT/NGN, USD 19/mes y CTA a prueba gratis.",
+          "en_vivo": "por verificar tras el despliegue",
+          "referencia": "commit a5851e39"
+        },
+        {
+          "pagina": "/proceso-licencia-homologacion/como-obtener-att-nclex/ (42 imp, 1 clic, pos 15,19, CTR 2,4%)",
+          "cambio": "seoTitle 'ATT NCLEX: qué es y cómo obtenerlo paso a paso 2026' (52 car., consulta real 'att nclex' al inicio); description 160 car. con respuesta directa y CTA; fecha visible 9-dic-2026.",
+          "en_vivo": "por verificar tras el despliegue",
+          "referencia": "commit 417e35e4"
+        }
+      ],
+      "excluidas": [
+        "/proceso-licencia-homologacion/cuanto-cuesta-el-nclex/, /estrategias-examen/que-es-el-nclex/, /recursos-nclex/libros-y-guias/ (articulo desbloquea-el-exito) y /prueba-gratis/ CRO: editadas el 8-dic (PRs #57-#60), dentro de 30 dias",
+        "/examen-nclex/fechas/ (pos 22, CTR 2,0%), /examen-nclex/requisitos/new-york/ (pos 29, CTR 3,4%), /preparacion-nclex/simuladores-examen/ (pos 27, CTR 13,3%), /preparacion-nclex/preguntas-practica/ (8 imp): CTR aceptable para su posicion o muestra muy chica",
+        "/examen-nclex/inscripcion/ y /preparacion-nclex/cursos/ (priorizadas por el plan): NO entraron al top 10 por impresiones del 28d (2 y 2 clics en el 28d previo, fuera del top-10 actual); se respetan sus ediciones del 16-nov"
+      ],
+      "articulos": "0 nuevos esta corrida. Maximo mensual 4: 3 ya publicados el 3-dic (que-es-cgfns-y-visascreen, nclex-puerto-rico, nclex-para-enfermeros-mexicanos). Queda 1 de cupo; sin candidato nuevo elegible (sin canibalizar, revision cannibalization.json 3-dic).",
+      "evaluar_el": "2027-01-06 (GSC 28d: portada y ATT; CTR objetivo CTR >= 4% en portada y ATT con posicion estable)",
+      "verificacion_en_vivo": "5 URLs con cache-buster tras el merge: / (title nuevo), ATT (title nuevo), /examen-nclex/fechas/ y /preparacion-nclex/cursos/ (controles, sin cambio), /precios/ (control, sin cambio)"
+    },
+    {
       "fecha": "2026-11-20",
       "tarea": "Paquete SEO P1 de la Auditoria SEO de Muse (19-nov): paginas de preguntas por tipo NGN. Pedido y aprobado por Christian; union tras la revision clinica de Alejandra Barreto, RN (confirmada por Christian el 20-nov).",
       "excepcion_aprobada": "Ninguna: son paginas nuevas; no se tocaron titulos ni metas de paginas existentes (congelamiento hasta 2026-12-08). El hub recibio una seccion nueva sin cambiar titulo ni meta.",
