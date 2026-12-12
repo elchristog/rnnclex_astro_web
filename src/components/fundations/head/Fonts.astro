@@ -5,18 +5,11 @@
 // re-acomodaba al llegar Poppins. Ahora: hoja normal (llega antes del primer pintado) + display=optional:
 // si Poppins no esta lista en ~100 ms se usa la del sistema en esa visita y NO se re-acomoda nada
 // (Poppins queda en cache y se usa desde la siguiente visita).
-// 12-dic-2026: la hoja era el unico render-blocking de la web (Lighthouse movil /precios/: ahorro ~720 ms,
-// puntaje mediana 92, meta >=95). Cambio: hoja asincrona (media=print -> onload all) manteniendo
-// display=optional, que no re-acomoda texto: si Poppins no llega en ~100 ms se pinta con la del sistema
-// en esa visita y queda en cache para la siguiente.
 ---
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=optional" />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=optional" media="print" onload="this.media='all'" />
-<noscript>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=optional" />
-</noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=optional" />
 <style is:global>
   :root, html, body {
     font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif !important;
