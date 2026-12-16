@@ -1,5 +1,5 @@
-# rnnclex.com — disavow generado por auditoría DataForSEO 2026-11-16
-# 58 dominios claramente tóxicos (directorios automáticos, páginas scan, PBN, spam). Subir a mano en
+# rnnclex.com — disavow generado por auditoría DataForSEO 2026-11-16, ampliado 2026-12-16
+# 62 dominios claramente tóxicos (directorios automáticos, páginas scan, PBN, spam). Subir a mano en
 # https://search.google.com/search-console/disavow-backlinks (propiedad sc-domain:rnnclex.com) — Google no permite subirlo por API.
 # NOTA: los enlaces de las plataformas de scan/estadísticas (lines.dev, sitemap scanners, ping farms) suelen
 # dejarse fuera del disavow según la política de Google; aquí solo van dominios con señales claras de spam (score >= 50, sin contenido real).
@@ -62,3 +62,8 @@ quero.party
 global-websites.pages.dev
 global-ranks.pages.dev
 huldra.pages.dev
+# --- Nuevos 2026-12-16 (DataForSEO, vistos 30-nov a 12-dic, spam 60-70) ---
+wioutlet.com
+teaserspublichouse.com
+film-japan.com
+merrigoldfinance.com

@@ -1,9 +1,14 @@
 {
-  "_nota": "Auditoria del perfil de enlaces de rnnclex.com. Fuente: DataForSEO Backlinks API (/v3/backlinks/summary/live y /v3/backlinks/referring_domains/live), leido 2026-11-16. Clasificacion: BUENO = enlace real de un sitio legitimo; NEUTRO = dudoso sin senal clara; BASURA = directorio automatico, granja de enlaces/PBN, pagina scan o spam (spam_score>=50 sin contexto real).",
-  "auditoria_fecha": "2026-11-16",
+  "_nota": "Auditoria del perfil de enlaces de rnnclex.com. Fuente: DataForSEO Backlinks API (/v3/backlinks/summary/live y /v3/backlinks/referring_domains/live), leido 2026-12-16. Clasificacion: BUENO = enlace real de un sitio legitimo; NEUTRO = dudoso sin senal clara; BASURA = directorio automatico, granja de enlaces/PBN, pagina scan o spam (spam_score>=50 sin contexto real).",
+  "auditoria_fecha": "2026-12-16",
   "disavow": "seo/disavow.txt",
   "dominios": [
-    {"clase": "BUENO", "dominio": "enfermerausa.com", "nota": "Sitio hermano legitimo (Enfermera en Estados Unidos LLC), enlace desde seccion real", "primera_vez": "2026-10-26", "spam_score": 0},
+    {"clase": "BUENO", "dominio": "enfermerausa.com", "nota": "Sitio hermano legitimo (Enfermera en Estados Unidos LLC), 85 enlaces desde footer y secciones reales", "primera_vez": "2026-10-26", "spam_score": 0},
+    {"clase": "BASURA", "dominio": "seosmalltool.info", "primera_vez": "2026-12-12", "nota": "no va al disavow: spam 45 por debajo del umbral >=50", "spam_score": 45},
+    {"clase": "BASURA", "dominio": "merrigoldfinance.com", "primera_vez": "2026-11-20", "spam_score": 70},
+    {"clase": "BASURA", "dominio": "wioutlet.com", "primera_vez": "2026-12-01", "spam_score": 60},
+    {"clase": "BASURA", "dominio": "teaserspublichouse.com", "primera_vez": "2026-12-01", "spam_score": 70},
+    {"clase": "BASURA", "dominio": "film-japan.com", "primera_vez": "2026-11-30", "spam_score": 60},
     {"clase": "BASURA", "dominio": "topentreno.com", "primera_vez": "2026-11-12", "spam_score": 60},
     {"clase": "BASURA", "dominio": "lorentius.com", "primera_vez": "2026-11-11", "spam_score": 60},
     {"clase": "BASURA", "dominio": "otorented.com", "primera_vez": "2026-11-10", "spam_score": 60},
@@ -14,8 +19,8 @@
     {"clase": "BASURA", "dominio": "dbike-us.com", "primera_vez": "2026-10-21", "spam_score": 60},
     {"clase": "BASURA", "dominio": "bureatag.com", "primera_vez": "2026-10-15", "spam_score": 60},
     {"clase": "BASURA", "dominio": "rank-seo-now.shop", "primera_vez": "2026-10-12", "spam_score": 70},
+    {"clase": "BASURA", "dominio": "urls-shortener.eu", "primera_vez": "2026-09-26", "spam_score": 50},
     {"clase": "BASURA", "dominio": "sahammurah.com", "primera_vez": "2026-09-23", "spam_score": 60},
-    {"clase": "BASURA", "dominio": "jake.eu", "primera_vez": "2026-09-22", "spam_score": 50},
     {"clase": "BASURA", "dominio": "onvaxs.com", "primera_vez": "2026-09-22", "spam_score": 60},
     {"clase": "BASURA", "dominio": "kernelpanicpodcast.com", "primera_vez": "2026-09-22", "spam_score": 70},
     {"clase": "BASURA", "dominio": "cvillico.com", "primera_vez": "2026-09-21", "spam_score": 60},
@@ -46,7 +51,6 @@
     {"clase": "BASURA", "dominio": "tunca.org", "primera_vez": "2026-04-30", "spam_score": 50},
     {"clase": "BASURA", "dominio": "sergechel.info", "primera_vez": "2026-04-13", "spam_score": 60},
     {"clase": "BASURA", "dominio": "ycm.info", "primera_vez": "2026-03-20", "spam_score": 50},
-    {"clase": "BASURA", "dominio": "urls-shortener.eu", "primera_vez": "2026-02-27", "spam_score": 50},
     {"clase": "BASURA", "dominio": "musweb.org", "primera_vez": "2026-02-13", "spam_score": 60},
     {"clase": "BASURA", "dominio": "booksreadr.org", "primera_vez": "2026-02-02", "spam_score": 60},
     {"clase": "BASURA", "dominio": "globalecommerce.org", "primera_vez": "2026-01-25", "spam_score": 60},
@@ -64,10 +68,10 @@
     {"clase": "BASURA", "dominio": "huldra.pages.dev", "primera_vez": "2023-10-14", "spam_score": 25}
   ],
   "recomendaciones": [
-    "58 de 59 dominios auditados (98%) son BASURA: enlaces automaticos de plataformas de scan/PBN, no ganados. La mayoria llego de forma organica a partir de 2023, no es un ataque puntual.",
-    "Google no permite subir el disavow por API: el dueno debe subir seo/disavow.txt a mano en https://search.google.com/search-console/disavow-backlinks (propiedad sc-domain:rnnclex.com). Mas de 10 dominios toxicos: cumple el umbral para recomendarlo.",
+    "62 de 63 dominios auditados (98%) son BASURA: enlaces automaticos de plataformas de scan/PBN, no ganados. Ritmo: ~4-5 dominios nuevos por mes.",
+    "Google no permite subir el disavow por API: el dueno debe subir seo/disavow.txt (62 dominios) a mano en https://search.google.com/search-console/disavow-backlinks (propiedad sc-domain:rnnclex.com). Mas de 10 dominios toxicos: cumple el umbral para recomendarlo.",
     "Con 98% de enlaces automaticos basura, se recomienda al dueno apagar settings.enable_backlinks (intercambio de enlaces de la plataforma) en Ryze: no se cambia desde aqui por instruccion explicita.",
-    "Unico enlace BUENO: enfermerausa.com (sitio hermano legitimo)."
+    "Unico enlace BUENO: enfermerausa.com (sitio hermano legitimo). seosmalltool.info (spam 45) queda fuera del disavow por umbral."
   ],
-  "resumen": {"basura": 58, "bueno": 1, "dominios_auditados": 59, "dominios_declarados": 64, "neutro": 0, "pct_basura": 98}
+  "resumen": {"basura": 62, "bueno": 1, "dominios_auditados": 63, "dominios_declarados": 64, "fuera_disavow_por_umbral": 1, "neutro": 0, "nuevos_desde_ultima_auditoria": 4, "pct_basura": 98}
 }
