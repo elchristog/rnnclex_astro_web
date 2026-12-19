@@ -50,7 +50,7 @@ Este es el primer paso oficial.
 
 **Acción:** Ve al sitio web de la Junta de Enfermería del estado donde deseas obtener la licencia (Links de abajo). Busca la sección de "Applications" o "Licensure by Examination".
 
-**Detalles:** Completa el formulario de solicitud en línea, paga la tarifa correspondiente a la junta y organiza el envío de tus transcripciones académicas oficiales desde tu escuela de enfermería. También deberás completar una verificación de antecedentes penales.
+**Detalles:** Completa el formulario de solicitud en línea, paga la tarifa correspondiente a la junta y organiza el envío de tus transcripciones académicas oficiales desde tu escuela de enfermería. También deberás completar una verificación de antecedentes penales. Si aplicas en Florida, sigue los [requisitos NCLEX Florida para enfermera extranjera](/examen-nclex/requisitos/florida/): solicitud en el portal MQA, Livescan de huellas y evaluación de credenciales (CES) antes de que la Junta te declare elegible.
 
 ### Regístrate para el NCLEX en el Sitio Web de Pearson VUE
 
