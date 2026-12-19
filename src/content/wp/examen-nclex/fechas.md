@@ -14,7 +14,7 @@ faqs: [{"question":"¿Cuáles son las fechas del examen NCLEX 2026?","answer":"N
 
 **Escrito por:** [Alejandra Barreto, RN, BSN](/equipo/), Líder del Programa rnnclex | **Última actualización:** 17 de octubre de 2026
 
-Si ya tienes tu ATT o estás por recibirla, este es el último paso logístico antes del examen. Aquí tienes cómo elegir la fecha, dónde consultar los centros y cuándo es el momento correcto de agendar. Si todavía no tienes ATT, empieza por [cómo obtener el ATT del NCLEX](/proceso-licencia-homologacion/como-obtener-att-nclex/) y revisa los [requisitos por estado](/examen-nclex/requisitos/).
+Si ya tienes tu ATT o estás por recibirla, este es el último paso logístico antes del examen. Aquí tienes cómo elegir la fecha, dónde consultar los centros y cuándo es el momento correcto de agendar. Si todavía no tienes ATT, empieza por [cómo obtener el ATT del NCLEX](/proceso-licencia-homologacion/como-obtener-att-nclex/) y revisa los [requisitos por estado](/examen-nclex/requisitos/). Y si tu licencia será en Florida, confirma primero que cumples los [requisitos NCLEX Florida para enfermera extranjera](/examen-nclex/requisitos/florida/): sin la elegibilidad de esa junta no hay ATT ni fecha que agendar.
 
 ## Cómo agendar tu fecha del NCLEX en 4 pasos
 
