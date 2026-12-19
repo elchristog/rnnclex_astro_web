@@ -61,7 +61,7 @@ La conclusión práctica: **gestión del cuidado y farmacología** pesan más qu
 2. **Si estudiaste fuera de EE. UU.**, tramita la evaluación de tu título, normalmente con [CGFNS/CES](/proceso-licencia-homologacion/que-es-cgfns-ces-professional-report/).
 3. **Regístrate en Pearson VUE** y paga la tarifa del examen, siguiendo la guía de [cómo registrarte al NCLEX paso a paso](/examen-nclex/inscripcion/).
 4. **Recibe tu ATT** (Authorization to Test), como explica la guía de [cómo obtener el ATT](/proceso-licencia-homologacion/como-obtener-att-nclex/).
-5. **Agenda tu fecha** en un centro: mira [fechas y centros de examen](/examen-nclex/fechas/).
+5. **Agenda tu fecha** en un centro: consulta las [fechas del examen NCLEX](/examen-nclex/fechas/) y elige fecha y sede.
 
 El resumen completo del trámite está en [cómo inscribirte al NCLEX](/proceso-licencia-homologacion/como-inscribirte-al-examen-nclex-en-2025/).
 
