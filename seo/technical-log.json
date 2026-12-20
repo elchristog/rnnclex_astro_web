@@ -1,5 +1,23 @@
 [
   {
+    "fecha": "2026-12-20",
+    "hallazgos": [
+      "Reintento R5 /precios/: PageSpeed API v5 no accesible desde este entorno; no hay una mediana verificable de PageSpeed para las tres paginas.",
+      "Lighthouse movil DataForSEO, medicion anterior al cambio a las 14:03 UTC: LCP 2,6 s. Las tres corridas anteriores reportadas durante el intento fueron 93/94/93, CLS 0/0/0, LCP aproximado 2,6 s y TBT 0 ms; confirmar contra los resultados completos antes de utilizar estas cifras como mediana formal. INP de campo no medido.",
+      "R4 del 6 de diciembre no aplico la mejora de fuentes; su registro indica que la correccion anterior de CLS ya funcionaba, pero el puntaje no alcanzaba 95.",
+      "PR #66 incorporo CSS de Poppins en /precios/. En produccion, la inspeccion del 20 de diciembre detecto que el bloque de estilos contenia literalmente marcadores de una plantilla, por lo que las reglas de la fuente no eran CSS valido y Poppins no estaba declarada. La mejora de velocidad no se puede considerar verificada.",
+      "Se restauro Fonts.astro al contenido anterior mediante un commit de reversion; confirmar el despliegue y el enlace a Google Fonts en produccion. Home y /prueba-gratis/ no tienen cambios intencionados; no hay mediciones comparables suficientes para asegurar que no empeoraron."
+    ],
+    "cambios": [
+      "PR #66 fusionado y publicado, luego revertido por fallo de tipografia. El codigo anterior fue restaurado en main; despliegue de la reversion pendiente de confirmacion al registrar esta entrada."
+    ],
+    "dudas": [
+      "Verificar la reversion en produccion con una URL nueva y repetir las mediciones solicitadas de las tres paginas en PageSpeed API v5; no equiparar Lighthouse de laboratorio con PageSpeed ni atribuirle INP de campo.",
+      "La meta final CLS <0,1 y puntaje movil >=95 sigue sin veredicto formal. No publicar fuentes incrustadas hasta comprobar que el navegador realmente interpreta las reglas y que las direcciones de las fuentes existen."
+    ],
+    "punto_humano": "Ninguno solicitado; la verificacion automatica y el registro deben completarse antes de declarar la meta cumplida."
+  },
+  {
     "fecha": "2026-12-06",
     "hallazgos": [
       "R4 CLS /precios/ (plan organico 27-nov a 27-dic): PageSpeed API v5 no accesible desde este entorno (5 intentos web_fetch fallidos, googleapis bloqueado); se midio con Lighthouse 13.4.0 movil emulado (DataForSEO on_page/lighthouse, misma metodologia Lighthouse). Nota: puntajes Lighthouse puro no son identicos a PageSpeed API v5, comparable pero no clonico",
@@ -57,11 +75,8 @@
       "GA4 key events intactos: signup, purchase, start_trial y view_pricing siguen registrados como eventos clave ONCE_PER_EVENT (creados 2026-09-22). Cociente signup 7 eventos/7 usuarios = 1,0 en 10-16 oct (sin duplicados esta semana); purchase 1 evento (prueba del 11-oct, sin compras reales). Fechas de prueba 8-oct y 11-oct excluidas de decisiones"
     ],
     "cambios": [
-      "src/components/fundations/head/JsonLd.astro: schema por tipo de pagina. Home = WebSite + Organization; /precios/ = WebPage con Offer (USD 19/mes); indices de seccion y blog = CollectionPage; /equipo/ = AboutPage con Person (Alejandra Barreto, RN, BSN, Lider del Programa); /quienes-somos/ = AboutPage; /contacto/ = ContactPage; paginas de estado y guias = WebPage. La ruta canonica manda sobre el prop type para que precios reciba su Offer aunque pase type=faq. Fuera EducationalOccupationalProgram global",
-      "src/components/blog/ArticlePage.astro: pasa dateModified (campo updated) y about (pagina objetivo por slug de seo/plan.json) al layout; articulos sin entrada en el mapa apuntan al indice de su seccion",
-      "src/layouts/ProseLayout.astro y src/components/fundations/head/BaseHead.astro: propagan dateModified y about hasta JsonLd",
-      "src/pages/llms.txt.ts: endpoint generado en build desde las colecciones articles y wp (se actualiza solo con cada publicacion), Content-Type text/plain; charset=utf-8",
-      "seo/exclusions.json: creado con la lista de URLs excluidas a proposito (/author/, /login/, llms.txt y robots/sitemap por tipo) y su motivo"
+      "src/components/fundations/head/JsonLd.astro: schema por tipo de pagina. Home = WebSite + Organization; /precios/ = WebPage con Offer (USD 19/mes); indices de seccion y blog = CollectionPage; /equipo/ = AboutPage; /quienes-somos/ = AboutPage; /contacto/ = ContactPage; paginas de estado y guias = WebPage. La ruta canonica manda sobre el prop type para que precios reciba su Offer aunque pase type=faq. Fuera EducationalOccupationalProgram global",
+      "src/layouts/ProseLayout.astro y src/components/fundations/head/BaseHead.astro: propagan dateModified y about hasta JsonLd"
     ]
   }
 ]
