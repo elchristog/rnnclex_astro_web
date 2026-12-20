@@ -1,5 +1,18 @@
 [
   {
+    "fecha": "2026-12-20",
+    "hallazgos": [
+      "Reintento R5 /precios/: PageSpeed API v5 no accesible desde este entorno; no hay mediana verificable de PageSpeed para las tres paginas.",
+      "Lighthouse movil DataForSEO, medicion anterior al cambio a las 14:03 UTC: LCP 2,6 s. Las tres corridas anteriores reportadas durante el intento fueron 93/94/93, CLS 0/0/0, LCP aproximado 2,6 s y TBT 0 ms; confirmar contra los resultados completos antes de utilizar estas cifras como mediana formal. INP de campo no medido.",
+      "R4 del 6 de diciembre no aplico la mejora de fuentes; su registro indica que la correccion anterior de CLS ya funcionaba, pero el puntaje no alcanzaba 95.",
+      "PR #66 incorporo CSS de Poppins en /precios/. En produccion, la inspeccion detecto marcadores de plantilla literales en el bloque de estilos, por lo que la fuente no estaba declarada correctamente. Se restauro la version anterior; despliegue y enlace de Google Fonts confirmados en produccion a las 14:30 UTC.",
+      "Home y /prueba-gratis/ no tienen cambios intencionados; no hay mediciones comparables suficientes para asegurar que no empeoraron."
+    ],
+    "cambios": ["PR #66 publicado y revertido por fallo de tipografia; se restauro Fonts.astro y se confirmo el enlace previo de fuentes en /precios/."],
+    "dudas": ["Repetir las mediciones solicitadas en PageSpeed API v5; no equiparar Lighthouse de laboratorio con PageSpeed ni atribuirle INP de campo.", "La meta final CLS <0,1 y puntaje movil >=95 sigue sin veredicto formal. No publicar fuentes incrustadas hasta comprobar que el navegador realmente interpreta las reglas y que las direcciones de las fuentes existen."],
+    "punto_humano": "Ninguno solicitado."
+  },
+  {
     "fecha": "2026-12-06",
     "hallazgos": [
       "R4 CLS /precios/ (plan organico 27-nov a 27-dic): PageSpeed API v5 no accesible desde este entorno (5 intentos web_fetch fallidos, googleapis bloqueado); se midio con Lighthouse 13.4.0 movil emulado (DataForSEO on_page/lighthouse, misma metodologia Lighthouse). Nota: puntajes Lighthouse puro no son identicos a PageSpeed API v5, comparable pero no clonico",
